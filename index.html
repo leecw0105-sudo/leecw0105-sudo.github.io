@@ -4,27 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>오빗웍스 ORBITWORKS</title>
-<meta name="description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네, 영화와 노래. 매일 다른 세계 한 편, 한곳에서.">
+<meta name="description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네, 영화, 음악. 매일 다른 세계 한 편, 한곳에서.">
 <meta name="theme-color" content="#090a0e">
 <link rel="canonical" href="https://leecw0105-sudo.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leecw0105-sudo.github.io/">
 <meta property="og:title" content="오빗웍스 ORBITWORKS">
-<meta property="og:description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네, 영화와 노래. 매일 다른 세계 한 편, 한곳에서.">
+<meta property="og:description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네, 영화, 음악. 매일 다른 세계 한 편, 한곳에서.">
 <meta property="og:image" content="https://leecw0105-sudo.github.io/img/og.jpg?3f518f56">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%23090a0e'/%3E%3Cg stroke='%23f3e2c0' fill='none' stroke-width='2.4'%3E%3Ccircle cx='24' cy='24' r='12'/%3E%3Cellipse cx='24' cy='24' rx='21' ry='6' transform='rotate(-32 24 24)'/%3E%3C/g%3E%3C/svg%3E">
 <style>
-@font-face{font-family:hub;src:url(font/hub.woff?2890bb9b) format('woff');font-weight:400;font-display:swap}
-@font-face{font-family:goods;src:url(font/goods.woff?0cc93f98) format('woff');font-weight:400;font-display:swap}
-@font-face{font-family:node;src:url(font/node.woff?5fa8dd19) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:hub;src:url(font/hub.woff?f368f3b9) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:goods;src:url(font/goods.woff?cc0ac2ab) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:node;src:url(font/node.woff?331c2542) format('woff');font-weight:400;font-display:swap}
 @font-face{font-family:dots;src:url(font/dots.woff?0f12de40) format('woff');font-weight:400;font-display:swap}
-@font-face{font-family:orbit;src:url(font/orbit.woff?955463c0) format('woff');font-weight:200 900;font-display:swap}
-@font-face{font-family:hong;src:url(font/hong.woff?c52b4226) format('woff');font-weight:400;font-display:swap}
-@font-face{font-family:pretendard;src:url(font/body-500.woff?ccd9efb6) format('woff');font-weight:500;font-display:swap}
-@font-face{font-family:pretendard;src:url(font/body-700.woff?587971c3) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:orbit;src:url(font/orbit.woff?b5215865) format('woff');font-weight:200 900;font-display:swap}
+@font-face{font-family:hong;src:url(font/hong.woff?86f1d109) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:pretendard;src:url(font/body-500.woff?148fecdf) format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:pretendard;src:url(font/body-700.woff?a2497d54) format('woff');font-weight:700;font-display:swap}
 :root{color-scheme:dark;--ink:#090a0e;--paper:#faf9f6;--cream:#f3e2c0;--accent:var(--cream);--muted:#b9bcc5;--line:#ffffff2b;--pad:max(5.35vw,env(safe-area-inset-left));--gap:12px;--head:calc(67px + env(safe-area-inset-top));--tile:clamp(142px,40vw,222px)}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden],dialog:not([open]){display:none!important}
@@ -41,7 +41,8 @@ h2{font-size:clamp(22px,2.25vw,42px);line-height:1.23;letter-spacing:-.04em}
 .dots{--accent:#ffd23f;--face:dots,monospace}
 .hong{--accent:#e3b23c;--face:hong,serif}
 .orbit{--accent:#9fc3ff;--face:orbit,serif;--weight:650}
-.film{--accent:#f3e2c0;--face:orbit,serif;--weight:620}
+.film,#music{--accent:var(--cream);--face:orbit,serif;--weight:620}
+.music{--face:pretendard,sans-serif;--weight:700}
 .display{font-family:var(--face);font-weight:var(--weight,400);line-height:1.28;letter-spacing:-.045em;text-wrap:balance}
 .circle,.btn{display:inline-flex;align-items:center;justify-content:center;flex:none;border:1px solid #ffffff5c;background:#10121770;color:white}
 .circle{width:44px;height:44px;border-radius:50%}
@@ -61,10 +62,15 @@ header.shade:before{opacity:1}
 .brand span{align-items:flex-start;flex-direction:column;gap:4px;font:400 24px/1 hub,serif;-webkit-text-stroke:.85px}
 .brand i{font:400 9px/1 hub,serif;letter-spacing:.12em;-webkit-text-stroke:.4px;color:var(--cream)}
 nav{gap:clamp(24px,3vw,64px);font-size:15px;font-weight:700}
-nav a{min-height:44px;gap:7px}
-nav a:not(:first-child){display:none}
-nav a:last-child svg{width:15px;height:15px}
-nav a:first-child svg{width:16px;height:16px}
+nav a{min-height:44px;min-width:44px;justify-content:center;white-space:nowrap}
+@media(max-width:599px){
+  nav{gap:clamp(0px,5vw - 19px,10px);font-size:14px}
+  nav a[href="#top"]{display:none}
+}
+@media(max-width:374px){
+  nav a[href="#goods"]{display:none}
+  .brand{gap:5px}.brand span{font-size:21px}.brand i{font-size:8px}
+}
 /* 첫 장면 */
 #hero{position:relative;height:88vh;height:88svh;min-height:540px;isolation:isolate;overflow:hidden;touch-action:pan-y pinch-zoom}
 .slide,.art,.portrait,.portrait>*{position:absolute;inset:0}
@@ -98,7 +104,7 @@ nav a:first-child svg{width:16px;height:16px}
 #pause svg{width:16px;height:16px}
 #pause:not(.paused) .resume,#pause.paused .halt{display:none}
 /* 가로 줄 */
-.shelf,#channels,#cinema{margin-top:clamp(38px,5.2vw,88px);position:relative}
+.shelf,#channels,#cinema,#music{margin-top:clamp(38px,5.2vw,88px);position:relative}
 #top{margin-top:clamp(6px,1.3svh,16px)}
 .heading,.single>h2,#channels>h2{margin:0 var(--pad)}
 .heading{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
@@ -164,7 +170,7 @@ video.ready{opacity:1}
 .marquee{position:relative;isolation:isolate;display:flex;justify-content:flex-end;align-items:flex-start;flex-direction:column;min-height:252px;padding:25px 6%}
 .marquee img,.marquee:after{position:absolute;inset:0;z-index:-2}
 .marquee:after{content:"";z-index:-1;background:linear-gradient(transparent 17%,#131211 100%)}
-.marquee h2{font-size:clamp(28px,7.9vw,52px);color:var(--cream);margin-top:8px}
+.marquee h3{font-size:clamp(28px,7.9vw,52px);color:var(--cream);margin-top:8px}
 .episode-list{padding:0 6% 10px}
 .episode{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding:18px 0}
 .episode .still{position:relative;flex:0 0 58px;aspect-ratio:9/16;border-radius:4px;z-index:0;background:#211e1b}
@@ -173,6 +179,50 @@ video.ready{opacity:1}
 .synopsis small{font-size:12px;color:var(--cream)}
 time{margin-left:8px;font-variant-numeric:tabular-nums;color:var(--muted)}
 .synopsis strong{font-size:18px;line-height:1.25;color:var(--paper)}
+/* 음반 */
+.imprint{margin:0 var(--pad);display:flex;gap:clamp(12px,1.4vw,28px);align-items:center;color:var(--cream)}
+.imprint h2{font-size:clamp(35px,4vw,72px)}
+.imprint p{font-size:clamp(14px,1.3vw,22px);color:#d6c9b3}
+.imprint:after{content:"";flex:1;height:4px;border-block:1px solid #f3e2c04d;order:1}
+.imprint svg{width:1em;height:1em;font-size:clamp(36px,4.4vw,82px);stroke-width:1;order:2}
+.record{margin-top:clamp(20px,2vw,36px)}
+.record+.record{margin-top:clamp(34px,4vw,76px)}
+.record .heading{gap:12px;margin-bottom:14px}
+.record h3{display:flex;align-items:center;gap:.65em;font-size:clamp(19px,1.8vw,34px);letter-spacing:-.035em}
+.side{display:grid;place-items:center;border:1px solid #f3e2c080;border-radius:3px;width:1.75em;height:1.75em;color:var(--cream);font-size:.7em}
+.listen{margin-left:auto;background:var(--cream);color:var(--ink);border:0;font-size:14px;padding-inline:15px}
+.listen svg{width:12px}
+.record .arrows button{width:44px;height:44px}
+.album{margin:0 var(--pad);display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.single-cover,.cut{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:clamp(8px,1vw,22px);align-items:center}
+.single-cover{align-self:start;grid-template-areas:"pic pic pic" "num title time" ". note .";font-size:clamp(20px,2vw,40px)}
+.sleeve{grid-area:pic;display:block;position:relative;width:100%;aspect-ratio:16/9;background:#191b22;overflow:hidden;border-radius:4px}
+.sleeve img{position:absolute;inset:0}
+.single-cover .sleeve{margin-bottom:14px}
+@media(max-width:599px){
+  .single-cover .sleeve{margin-inline:calc(-1 * var(--pad));width:calc(100% + 2 * var(--pad));border-radius:0}
+}
+.record strong{grid-area:title;line-height:1.28;letter-spacing:-.025em}
+.note{display:block;grid-area:note;font-size:clamp(13px,1.05vw,19px);line-height:1.45;color:var(--muted);margin-top:4px}
+.number,.record time{font-size:clamp(13px,1vw,18px);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.number{grid-area:num;min-width:2.2ch;white-space:nowrap;color:var(--cream)}
+.record time{grid-area:time;white-space:nowrap;margin:0}
+.cuts{display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
+.cut{flex:1 0 auto;min-height:56px;grid-template-columns:auto clamp(56px,18vw,104px) minmax(0,1fr) auto;grid-template-areas:"num pic title time" "num pic note time";border-top:1px solid var(--line);padding:12px 0;font-size:clamp(15px,1.23vw,24px)}
+.cut strong{align-self:end}
+.cut .note{align-self:start}
+.record .track{margin:0;padding-block:5px}
+.soundtrack{flex:0 0 min(74vw,360px);min-width:0;scroll-snap-align:start;font-size:clamp(18px,1.5vw,30px)}
+.soundtrack small{display:flex;justify-content:space-between;color:var(--cream);font-size:clamp(13px,1vw,18px);margin:12px 0 5px}
+.record a:is(:hover,:focus-visible) strong{color:var(--cream);text-decoration:underline;text-underline-offset:.18em}
+@media(min-width:600px){
+  .soundtrack{flex-basis:40vw}
+}
+@media(min-width:900px){
+  .album{grid-template-columns:repeat(2,minmax(0,1fr));gap:3vw}
+  .cut{grid-template-columns:auto clamp(58px,6.4vw,146px) minmax(0,1fr) auto;padding:clamp(7px,.65vw,14px) 0}
+  .soundtrack{flex-basis:calc((100% - 3 * var(--gap))/4)}
+}
 footer{margin:clamp(42px,5vw,96px) var(--pad) 0;padding-bottom:calc(40px + env(safe-area-inset-bottom));font-size:13px;color:#a7aab4}
 #goods{display:flex;gap:12px;align-items:center;margin-bottom:23px;border-block:1px solid var(--line);padding:22px 0;color:var(--paper)}
 #goods b{font:400 23px/1.2 goods,sans-serif}
@@ -188,6 +238,7 @@ dialog::backdrop{background:#020305e0;backdrop-filter:blur(10px)}
 #dismiss{position:absolute;right:12px;top:12px;z-index:1;background:#090a0eca}
 #screen{display:grid;place-items:center;background:black;min-height:160px}
 iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh,166vw);background:black}
+#player.song #screen{min-width:0;grid-template-columns:minmax(0,1fr)}
 #player.song iframe{height:auto;aspect-ratio:16/9}
 .context{padding:21px}
 .context small{color:var(--accent);font-size:14px;font-weight:700}
@@ -229,7 +280,6 @@ iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh
 @media(min-width:900px){
   :root{--pad:5.55vw;--tile:clamp(170px,15.3vw,314px);--head:90px;--gap:clamp(15px,1.4vw,34px)}
   .brand svg{width:47px;height:47px}.brand span{font-size:29px}.brand i{font-size:10.7px}
-  nav a:not(:first-child){display:flex}nav a:first-child svg{display:none}
   #hero{height:94vh;height:94svh;min-height:610px;max-height:80vw}
   .art{display:block;object-position:center 46%}
   .portrait{left:auto;width:min(60vw,79svh);min-width:42vw;right:2.5%;mask-image:linear-gradient(90deg,transparent,#000 25%,#000 76%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%,#000 76%,transparent)}
@@ -280,7 +330,7 @@ iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh
   .marquee{position:static;isolation:auto;flex:1;padding:4vw}
   .marquee img{width:68%;object-position:38% 50%}
   .marquee:after{background:linear-gradient(90deg,transparent 24%,#131211 57%),linear-gradient(0deg,#131211,transparent 64%)}
-  .marquee h2{font-size:clamp(31px,3.48vw,78px);margin-top:18px}
+  .marquee h3{font-size:clamp(31px,3.48vw,78px);margin-top:18px}
   .episode-list{width:50%;padding:14px 3%}
   .episode:first-child{border:0}
   .episode .still{flex-basis:clamp(55px,4.65vw,88px)}
@@ -316,7 +366,7 @@ iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
-<noscript><style>.steps,.sound,.select:after,[data-src],.arrows{display:none!important}.panel{overflow:visible}.more .actions{flex-wrap:wrap}</style></noscript>
+<noscript><style>.steps,.sound,.select:after,[data-src],.arrows,.listen{display:none!important}.panel{overflow:visible}.more .actions{flex-wrap:wrap}</style></noscript>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
@@ -337,8 +387,8 @@ iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh
 <h1><a class="brand" href="#hero" aria-label="오빗웍스 ORBITWORKS">
 <svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="14.5"/><ellipse cx="25" cy="25" rx="26" ry="7.3" transform="rotate(-35 25 25)"/><circle cx="36" cy="14" r="3.2" fill="currentColor" stroke="none"/></svg>
 <span>오빗웍스<i>ORBITWORKS</i></span></a></h1>
-<nav aria-label="바로 가기"><a href="#channels"><svg aria-hidden="true"><use href="#i-grid"/></svg>채널</a>
-<a href="#top">많이 본 편</a><a href="#cinema">영화</a><a href="#goods">살림템</a></nav>
+<nav aria-label="바로 가기"><a href="#channels">채널</a>
+<a href="#top">많이 본 편</a><a href="#cinema">영화</a><a href="#music">음악</a><a href="#goods">살림템</a></nav>
 </header>
 <main>
 <section id="hero" aria-label="추천 장면" aria-roledescription="슬라이드">
@@ -387,50 +437,50 @@ iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh
 <div class="heading"><h2 class="">많이 본 편 <span class="top-ten">TOP 10</span></h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
 <button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
 <div class="track" tabindex="0" role="group" aria-label="많이 본 편"><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="1위 도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
-<b class="rank" aria-hidden="true">1</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="2위 빈 의자 1편, 따라오는 것">
-<b class="rank" aria-hidden="true">2</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="caption"><small>빈 의자</small><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/JO9MeyJtFb0" data-id="JO9MeyJtFb0" aria-label="3위 숫자로 읽는 에너지 23도를 20도로 낮추면 한 달 2만 원?">
-<b class="rank" aria-hidden="true">3</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/JO9MeyJtFb0.webp?10d98d62"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/JO9MeyJtFb0.webp?10d98d62"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">23도를 20도로 낮추면 한 달 2만 원?</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="4위 도트백과 3,200년 숨바꼭질, 왕자의 관">
-<b class="rank" aria-hidden="true">4</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="5위 도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
-<b class="rank" aria-hidden="true">5</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/EMA2i4qEuJI" data-id="EMA2i4qEuJI" aria-label="6위 콘센트 이야기 한 칸에 한 벌">
-<b class="rank" aria-hidden="true">6</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/EMA2i4qEuJI.webp?fb54a060"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/EMA2i4qEuJI.webp?fb54a060"></noscript></span><span class="caption"><small>콘센트 이야기</small><strong class="display">한 칸에 한 벌</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ZqlF_U3efOE" data-id="ZqlF_U3efOE" aria-label="7위 숫자로 읽는 에너지 미국 최대 전력망에 생긴 16,313MW 빈틈">
-<b class="rank" aria-hidden="true">7</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/ZqlF_U3efOE.webp?71f5920a"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ZqlF_U3efOE.webp?71f5920a"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">미국 최대 전력망에 생긴 16,313MW 빈틈</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="8위 도트백과 초강력 풀 만들다 망한 날">
-<b class="rank" aria-hidden="true">8</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/M27EtIjIsks" data-id="M27EtIjIsks" aria-label="9위 숫자로 읽는 에너지 원전 20년 계약과 우리 집 전기요">
-<b class="rank" aria-hidden="true">9</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/M27EtIjIsks.webp?b5374403"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/M27EtIjIsks.webp?b5374403"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">원전 20년 계약과 우리 집 전기요</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/xcRsqb3AAo4" data-id="xcRsqb3AAo4" aria-label="10위 콘센트 이야기 남는 햇빛, 아까워서">
-<b class="rank" aria-hidden="true">10</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/xcRsqb3AAo4.webp?a9cb293e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/xcRsqb3AAo4.webp?a9cb293e"></noscript></span><span class="caption"><small>콘센트 이야기</small><strong class="display">남는 햇빛, 아까워서</strong></span></span></a></div></section>
+<b class="rank" aria-hidden="true">1</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="2위 빈 의자 1편, 따라오는 것">
+<b class="rank" aria-hidden="true">2</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="caption"><small>빈 의자</small><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="3위 도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
+<b class="rank" aria-hidden="true">3</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/JO9MeyJtFb0" data-id="JO9MeyJtFb0" aria-label="4위 숫자로 읽는 에너지 23도를 20도로 낮추면 한 달 2만 원?">
+<b class="rank" aria-hidden="true">4</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/JO9MeyJtFb0.webp?10d98d62"><noscript><img alt="" decoding="async" loading="lazy" src="m/JO9MeyJtFb0.webp?10d98d62"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">23도를 20도로 낮추면 한 달 2만 원?</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="5위 도트백과 3,200년 숨바꼭질, 왕자의 관">
+<b class="rank" aria-hidden="true">5</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/EMA2i4qEuJI" data-id="EMA2i4qEuJI" aria-label="6위 콘센트 이야기 한 칸에 한 벌">
+<b class="rank" aria-hidden="true">6</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/EMA2i4qEuJI.webp?fb54a060"><noscript><img alt="" decoding="async" loading="lazy" src="m/EMA2i4qEuJI.webp?fb54a060"></noscript></span><span class="caption"><small>콘센트 이야기</small><strong class="display">한 칸에 한 벌</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ZqlF_U3efOE" data-id="ZqlF_U3efOE" aria-label="7위 숫자로 읽는 에너지 미국 최대 전력망에 생긴 16,313MW 빈틈">
+<b class="rank" aria-hidden="true">7</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/ZqlF_U3efOE.webp?71f5920a"><noscript><img alt="" decoding="async" loading="lazy" src="m/ZqlF_U3efOE.webp?71f5920a"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">미국 최대 전력망에 생긴 16,313MW 빈틈</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="8위 도트백과 초강력 풀 만들다 망한 날">
+<b class="rank" aria-hidden="true">8</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/M27EtIjIsks" data-id="M27EtIjIsks" aria-label="9위 숫자로 읽는 에너지 원전 20년 계약과 우리 집 전기요">
+<b class="rank" aria-hidden="true">9</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/M27EtIjIsks.webp?b5374403"><noscript><img alt="" decoding="async" loading="lazy" src="m/M27EtIjIsks.webp?b5374403"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">원전 20년 계약과 우리 집 전기요</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/xcRsqb3AAo4" data-id="xcRsqb3AAo4" aria-label="10위 콘센트 이야기 남는 햇빛, 아까워서">
+<b class="rank" aria-hidden="true">10</b><span class="card"><span class="still "><img alt="" decoding="async" data-src="m/xcRsqb3AAo4.webp?a9cb293e"><noscript><img alt="" decoding="async" loading="lazy" src="m/xcRsqb3AAo4.webp?a9cb293e"></noscript></span><span class="caption"><small>콘센트 이야기</small><strong class="display">남는 햇빛, 아까워서</strong></span></span></a></div></section>
 <section class="shelf " id="new" data-row>
 <div class="heading"><h2 class="">새로 올라온 편 <small class="source">릴스 기준</small></h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
 <button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
 <div class="track" tabindex="0" role="group" aria-label="새로 올라온 편"><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="도트백과 초강력 풀 만들다 망한 날">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="new" data-until="1798331547">새 편</span><span class="caption"><small>도트백과</small><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="new" data-until="1798331221">새 편</span><span class="caption"><small>도트백과</small><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile orbit" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY" aria-label="돌아버리겠네 멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/HBDi7U_CqlY.webp?9c2b8d75"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/HBDi7U_CqlY.webp?9c2b8d75"></noscript></span><span class="new" data-until="1798331174">새 편</span><span class="caption"><small>돌아버리겠네</small><strong class="display">멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8" aria-label="빈 의자 3편, 10초 뒤">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/Jq3Cn8bv9W8.webp?5e73fc39"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/Jq3Cn8bv9W8.webp?5e73fc39"></noscript></span><span class="new" data-until="1798331119">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">3편, 10초 뒤</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/gZPTEEwBceE" data-id="gZPTEEwBceE" aria-label="빈 의자 2편, 여기, 아까 지나왔는데">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gZPTEEwBceE.webp?17cd72ed"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gZPTEEwBceE.webp?17cd72ed"></noscript></span><span class="new" data-until="1798331050">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">2편, 여기, 아까 지나왔는데</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="빈 의자 1편, 따라오는 것">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="new" data-until="1798330983">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="new" data-until="1798330912">새 편</span><span class="caption"><small>도트백과</small><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="도트백과 3,200년 숨바꼭질, 왕자의 관">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="new" data-until="1798330853">새 편</span><span class="caption"><small>도트백과</small><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a></div></section>
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="new" data-until="1798331547">새 편</span><span class="caption"><small>도트백과</small><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="new" data-until="1798331221">새 편</span><span class="caption"><small>도트백과</small><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile orbit" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY" aria-label="돌아버리겠네 멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/HBDi7U_CqlY.webp?9c2b8d75"><noscript><img alt="" decoding="async" loading="lazy" src="m/HBDi7U_CqlY.webp?9c2b8d75"></noscript></span><span class="new" data-until="1798331174">새 편</span><span class="caption"><small>돌아버리겠네</small><strong class="display">멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8" aria-label="빈 의자 3편, 10초 뒤">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/Jq3Cn8bv9W8.webp?5e73fc39"><noscript><img alt="" decoding="async" loading="lazy" src="m/Jq3Cn8bv9W8.webp?5e73fc39"></noscript></span><span class="new" data-until="1798331119">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">3편, 10초 뒤</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/gZPTEEwBceE" data-id="gZPTEEwBceE" aria-label="빈 의자 2편, 여기, 아까 지나왔는데">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/gZPTEEwBceE.webp?17cd72ed"><noscript><img alt="" decoding="async" loading="lazy" src="m/gZPTEEwBceE.webp?17cd72ed"></noscript></span><span class="new" data-until="1798331050">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">2편, 여기, 아까 지나왔는데</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="빈 의자 1편, 따라오는 것">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="new" data-until="1798330983">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="new" data-until="1798330912">새 편</span><span class="caption"><small>도트백과</small><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="도트백과 3,200년 숨바꼭질, 왕자의 관">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="new" data-until="1798330853">새 편</span><span class="caption"><small>도트백과</small><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a></div></section>
 <section id="channels" aria-label="채널">
 <h2>채널</h2>
 <div class="panels" tabindex="0" role="group" aria-label="채널 목록"><article class="panel node" id="channel-node">
-<img class="" alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다" decoding="async" data-src="img/node-tall.webp?8dee8cd7"><noscript><img class="" alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다" decoding="async" loading="lazy" src="img/node-tall.webp?8dee8cd7"></noscript>
+<img alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다" decoding="async" data-src="img/node-tall.webp?8dee8cd7"><noscript><img alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다" decoding="async" loading="lazy" src="img/node-tall.webp?8dee8cd7"></noscript>
 <button class="select" aria-expanded="true" aria-controls="more-node"><span class="display">노드 | NODE</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
 <div class="more" id="more-node"><p>결국, 콘센트 하나. <small>6편</small></p>
 <a class="latest" href="https://www.youtube.com/shorts/ChTH91asjG0" data-id="ChTH91asjG0"><small>최근 편</small> 세상에서 제일 싼 택시<svg aria-hidden="true"><use href="#i-play"/></svg></a>
 <div class="actions"><a class="btn subscribe" href="https://www.youtube.com/@dangajangbu?sub_confirmation=1">구독하기</a>
 <a class="btn visit" href="https://www.youtube.com/@dangajangbu">채널 열기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article><article class="panel dots" id="channel-dots">
-<img class="" alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" decoding="async" data-src="img/dots-tall.webp?181a0dab"><noscript><img class="" alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" decoding="async" loading="lazy" src="img/dots-tall.webp?181a0dab"></noscript>
+<img alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" decoding="async" data-src="img/dots-tall.webp?181a0dab"><noscript><img alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" decoding="async" loading="lazy" src="img/dots-tall.webp?181a0dab"></noscript>
 <button class="select" aria-expanded="true" aria-controls="more-dots"><span class="display">도트백과</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
 <div class="more" id="more-dots"><p>한 칸 남았는데. <small>5편</small></p>
 <a class="latest" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk"><small>최근 편</small> 1,500만 년 넘게 못 연 남극 얼음 밑 호수<svg aria-hidden="true"><use href="#i-play"/></svg></a>
 <div class="actions"><a class="btn subscribe" href="https://www.youtube.com/@dotlabkr?sub_confirmation=1">구독하기</a>
 <a class="btn visit" href="https://www.youtube.com/@dotlabkr">채널 열기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article><article class="panel orbit" id="channel-orbit">
-<img class="" alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" decoding="async" data-src="img/orbit-tall.webp?f5cf8832"><noscript><img class="" alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" decoding="async" loading="lazy" src="img/orbit-tall.webp?f5cf8832"></noscript>
+<img alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" decoding="async" data-src="img/orbit-tall.webp?f5cf8832"><noscript><img alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" decoding="async" loading="lazy" src="img/orbit-tall.webp?f5cf8832"></noscript>
 <button class="select" aria-expanded="true" aria-controls="more-orbit"><span class="display">오빗웍스</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
-<div class="more" id="more-orbit"><p>7만 년째, 집에 가는 중 <small>5편</small></p>
+<div class="more" id="more-orbit"><p>7만 년째, 집에 가는 중 <small>16편</small></p>
 <a class="latest" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY"><small>최근 편</small> 멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다<svg aria-hidden="true"><use href="#i-play"/></svg></a>
 <div class="actions"><a class="btn subscribe" href="https://www.youtube.com/@cworbitworks?sub_confirmation=1">구독하기</a>
 <a class="btn visit" href="https://www.youtube.com/@cworbitworks">채널 열기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article><article class="panel hong" id="channel-hong">
-<img class="" alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" decoding="async" data-src="img/hong-tall.webp?e1f986ff"><noscript><img class="" alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" decoding="async" loading="lazy" src="img/hong-tall.webp?e1f986ff"></noscript>
+<img alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" decoding="async" data-src="img/hong-tall.webp?e1f986ff"><noscript><img alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" decoding="async" loading="lazy" src="img/hong-tall.webp?e1f986ff"></noscript>
 <button class="select" aria-expanded="true" aria-controls="more-hong"><span class="display">홍타로</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
 <div class="more" id="more-hong"><p>부재중 전화 1통 <small>3편</small></p>
 <a class="latest" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8"><small>최근 편</small> 3편, 10초 뒤<svg aria-hidden="true"><use href="#i-play"/></svg></a>
@@ -441,52 +491,60 @@ iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh
 <div class="heading"><h2 class="display">빈 의자</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
 <button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
 <div class="track" tabindex="0" role="group" aria-label="빈 의자"><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="빈 의자 1편, 따라오는 것">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="caption"><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/gZPTEEwBceE" data-id="gZPTEEwBceE" aria-label="빈 의자 2편, 여기, 아까 지나왔는데">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gZPTEEwBceE.webp?17cd72ed"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gZPTEEwBceE.webp?17cd72ed"></noscript></span><span class="caption"><strong class="display">2편, 여기, 아까 지나왔는데</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8" aria-label="빈 의자 3편, 10초 뒤">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/Jq3Cn8bv9W8.webp?5e73fc39"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/Jq3Cn8bv9W8.webp?5e73fc39"></noscript></span><span class="caption"><strong class="display">3편, 10초 뒤</strong></span></span></a></div></section><section class="shelf series orbit single" id="series-1" data-row>
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="caption"><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/gZPTEEwBceE" data-id="gZPTEEwBceE" aria-label="빈 의자 2편, 여기, 아까 지나왔는데">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/gZPTEEwBceE.webp?17cd72ed"><noscript><img alt="" decoding="async" loading="lazy" src="m/gZPTEEwBceE.webp?17cd72ed"></noscript></span><span class="caption"><strong class="display">2편, 여기, 아까 지나왔는데</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8" aria-label="빈 의자 3편, 10초 뒤">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/Jq3Cn8bv9W8.webp?5e73fc39"><noscript><img alt="" decoding="async" loading="lazy" src="m/Jq3Cn8bv9W8.webp?5e73fc39"></noscript></span><span class="caption"><strong class="display">3편, 10초 뒤</strong></span></span></a></div></section><section class="shelf series orbit single" id="series-1" data-row>
 <h2 class="display">돌아버리겠네 <small>사람들이 모르는 멕시코</small></h2>
-<a class="feature" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY"><img class="art" alt="" decoding="async" data-src="img/orbit-wide.webp?85096405"><noscript><img class="art" alt="" decoding="async" loading="lazy" src="img/orbit-wide.webp?85096405"></noscript><span class="still "><img class="" alt="" decoding="async" data-src="m/HBDi7U_CqlY.webp?9c2b8d75"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/HBDi7U_CqlY.webp?9c2b8d75"></noscript></span>
+<a class="feature" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY"><img class="art" alt="" decoding="async" data-src="img/orbit-wide.webp?85096405"><noscript><img class="art" alt="" decoding="async" loading="lazy" src="img/orbit-wide.webp?85096405"></noscript><span class="still "><img alt="" decoding="async" data-src="m/HBDi7U_CqlY.webp?9c2b8d75"><noscript><img alt="" decoding="async" loading="lazy" src="m/HBDi7U_CqlY.webp?9c2b8d75"></noscript></span>
 <span class="feature-copy"><strong class="display">멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</strong>
 <span>이 현장에서 전화가 터지는 곳은 딱 한 군데다.</span><b class="btn play"><svg aria-hidden="true"><use href="#i-play"/></svg>재생</b></span></a></section><section class="shelf series dots" id="series-2" data-row>
 <div class="heading"><h2 class="display">도트백과</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
 <button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
 <div class="track" tabindex="0" role="group" aria-label="도트백과"><a class="tile dots" href="https://www.youtube.com/shorts/DY8mpTwPRuA" data-id="DY8mpTwPRuA" aria-label="도트백과 주머니 속 초콜릿이 녹아버린 날">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/DY8mpTwPRuA.webp?abb5058e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/DY8mpTwPRuA.webp?abb5058e"></noscript></span><span class="caption"><strong class="display">주머니 속 초콜릿이 녹아버린 날</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="도트백과 3,200년 숨바꼭질, 왕자의 관">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="caption"><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="caption"><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="caption"><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="도트백과 초강력 풀 만들다 망한 날">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="caption"><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a></div></section><section class="shelf series node short" id="series-3" data-row>
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/DY8mpTwPRuA.webp?abb5058e"><noscript><img alt="" decoding="async" loading="lazy" src="m/DY8mpTwPRuA.webp?abb5058e"></noscript></span><span class="caption"><strong class="display">주머니 속 초콜릿이 녹아버린 날</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="도트백과 3,200년 숨바꼭질, 왕자의 관">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="caption"><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="caption"><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="caption"><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="도트백과 초강력 풀 만들다 망한 날">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="caption"><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a></div></section><section class="shelf series node short" id="series-3" data-row>
 <div class="heading"><h2 class="display">콘센트 이야기</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
 <button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
 <div class="track" tabindex="0" role="group" aria-label="콘센트 이야기"><a class="tile node" href="https://www.youtube.com/shorts/xcRsqb3AAo4" data-id="xcRsqb3AAo4" aria-label="콘센트 이야기 남는 햇빛, 아까워서">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/xcRsqb3AAo4.webp?a9cb293e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/xcRsqb3AAo4.webp?a9cb293e"></noscript></span><span class="caption"><strong class="display">남는 햇빛, 아까워서</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/EMA2i4qEuJI" data-id="EMA2i4qEuJI" aria-label="콘센트 이야기 한 칸에 한 벌">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/EMA2i4qEuJI.webp?fb54a060"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/EMA2i4qEuJI.webp?fb54a060"></noscript></span><span class="caption"><strong class="display">한 칸에 한 벌</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ChTH91asjG0" data-id="ChTH91asjG0" aria-label="콘센트 이야기 세상에서 제일 싼 택시">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/ChTH91asjG0.webp?f3b4a1af"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ChTH91asjG0.webp?f3b4a1af"></noscript></span><span class="caption"><strong class="display">세상에서 제일 싼 택시</strong></span></span></a></div></section><section class="shelf series node short" id="series-4" data-row>
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/xcRsqb3AAo4.webp?a9cb293e"><noscript><img alt="" decoding="async" loading="lazy" src="m/xcRsqb3AAo4.webp?a9cb293e"></noscript></span><span class="caption"><strong class="display">남는 햇빛, 아까워서</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/EMA2i4qEuJI" data-id="EMA2i4qEuJI" aria-label="콘센트 이야기 한 칸에 한 벌">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/EMA2i4qEuJI.webp?fb54a060"><noscript><img alt="" decoding="async" loading="lazy" src="m/EMA2i4qEuJI.webp?fb54a060"></noscript></span><span class="caption"><strong class="display">한 칸에 한 벌</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ChTH91asjG0" data-id="ChTH91asjG0" aria-label="콘센트 이야기 세상에서 제일 싼 택시">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/ChTH91asjG0.webp?f3b4a1af"><noscript><img alt="" decoding="async" loading="lazy" src="m/ChTH91asjG0.webp?f3b4a1af"></noscript></span><span class="caption"><strong class="display">세상에서 제일 싼 택시</strong></span></span></a></div></section><section class="shelf series node short" id="series-4" data-row>
 <div class="heading"><h2 class="display">숫자로 읽는 에너지</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
 <button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
 <div class="track" tabindex="0" role="group" aria-label="숫자로 읽는 에너지"><a class="tile node" href="https://www.youtube.com/shorts/M27EtIjIsks" data-id="M27EtIjIsks" aria-label="숫자로 읽는 에너지 원전 20년 계약과 우리 집 전기요">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/M27EtIjIsks.webp?b5374403"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/M27EtIjIsks.webp?b5374403"></noscript></span><span class="caption"><strong class="display">원전 20년 계약과 우리 집 전기요</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/JO9MeyJtFb0" data-id="JO9MeyJtFb0" aria-label="숫자로 읽는 에너지 23도를 20도로 낮추면 한 달 2만 원?">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/JO9MeyJtFb0.webp?10d98d62"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/JO9MeyJtFb0.webp?10d98d62"></noscript></span><span class="caption"><strong class="display">23도를 20도로 낮추면 한 달 2만 원?</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ZqlF_U3efOE" data-id="ZqlF_U3efOE" aria-label="숫자로 읽는 에너지 미국 최대 전력망에 생긴 16,313MW 빈틈">
-<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/ZqlF_U3efOE.webp?71f5920a"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ZqlF_U3efOE.webp?71f5920a"></noscript></span><span class="caption"><strong class="display">미국 최대 전력망에 생긴 16,313MW 빈틈</strong></span></span></a></div></section>
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/M27EtIjIsks.webp?b5374403"><noscript><img alt="" decoding="async" loading="lazy" src="m/M27EtIjIsks.webp?b5374403"></noscript></span><span class="caption"><strong class="display">원전 20년 계약과 우리 집 전기요</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/JO9MeyJtFb0" data-id="JO9MeyJtFb0" aria-label="숫자로 읽는 에너지 23도를 20도로 낮추면 한 달 2만 원?">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/JO9MeyJtFb0.webp?10d98d62"><noscript><img alt="" decoding="async" loading="lazy" src="m/JO9MeyJtFb0.webp?10d98d62"></noscript></span><span class="caption"><strong class="display">23도를 20도로 낮추면 한 달 2만 원?</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ZqlF_U3efOE" data-id="ZqlF_U3efOE" aria-label="숫자로 읽는 에너지 미국 최대 전력망에 생긴 16,313MW 빈틈">
+<span class="card"><span class="still "><img alt="" decoding="async" data-src="m/ZqlF_U3efOE.webp?71f5920a"><noscript><img alt="" decoding="async" loading="lazy" src="m/ZqlF_U3efOE.webp?71f5920a"></noscript></span><span class="caption"><strong class="display">미국 최대 전력망에 생긴 16,313MW 빈틈</strong></span></span></a></div></section>
 <section id="cinema" class="film" data-row>
-<div class="marquee"><img class="" alt="" decoding="async" data-src="m/cinema.webp?542543dc"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/cinema.webp?542543dc"></noscript><div class="eyebrow"><svg aria-hidden="true"><use href="#i-film"/></svg>영화와 주제가</div>
-<h2 class="display">내일은 몇 시예요?</h2></div>
-<div class="episode-list"><a class="episode" href="https://www.youtube.com/watch?v=wJKkBCiWaMU" data-id="wJKkBCiWaMU"><span class="still "><img class="" alt="" decoding="async" data-src="m/wJKkBCiWaMU.webp?a6b12d26"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/wJKkBCiWaMU.webp?a6b12d26"></noscript></span><span class="synopsis">
+<div class="marquee"><img alt="" decoding="async" data-src="m/cinema.webp?542543dc"><noscript><img alt="" decoding="async" loading="lazy" src="m/cinema.webp?542543dc"></noscript><h2 class="eyebrow"><svg aria-hidden="true"><use href="#i-film"/></svg>영화</h2>
+<h3 class="display">내일은 몇 시예요?</h3></div>
+<div class="episode-list"><a class="episode" href="https://www.youtube.com/watch?v=wJKkBCiWaMU" data-id="wJKkBCiWaMU"><span class="still "><img alt="" decoding="async" data-src="m/wJKkBCiWaMU.webp?a6b12d26"><noscript><img alt="" decoding="async" loading="lazy" src="m/wJKkBCiWaMU.webp?a6b12d26"></noscript></span><span class="synopsis">
 <small>1화 <time>8:01</time></small><strong>돌아오는 표</strong>
-<span>아빠가 맡긴 표 한 장. 딸은 거실에 종이 매표소를 연다.</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a><a class="episode" href="https://www.youtube.com/watch?v=99V_jQjYyXo" data-id="99V_jQjYyXo"><span class="still "><img class="" alt="" decoding="async" data-src="m/99V_jQjYyXo.webp?98316900"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/99V_jQjYyXo.webp?98316900"></noscript></span><span class="synopsis">
+<span>아빠가 맡긴 표 한 장. 딸은 거실에 종이 매표소를 연다.</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a><a class="episode" href="https://www.youtube.com/watch?v=99V_jQjYyXo" data-id="99V_jQjYyXo"><span class="still "><img alt="" decoding="async" data-src="m/99V_jQjYyXo.webp?98316900"><noscript><img alt="" decoding="async" loading="lazy" src="m/99V_jQjYyXo.webp?98316900"></noscript></span><span class="synopsis">
 <small>2화 <time>10:45</time></small><strong>열 밤만 더</strong>
-<span>매일 같은 시각에 걸려 오는 전화에 딸이 묻는다. “이거 녹음이야?”</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a><a class="episode" href="https://www.youtube.com/watch?v=ScIDy1hvM9U" data-id="ScIDy1hvM9U"><span class="still "><img class="" alt="" decoding="async" data-src="m/ScIDy1hvM9U.webp?42577f9f"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ScIDy1hvM9U.webp?42577f9f"></noscript></span><span class="synopsis">
-<small>1화 주제가 <time>3:46</time></small><strong>표 뒷면</strong>
-<span>열다섯 시간 떨어진 아빠와 딸이 주고받는 종이 표 한 장.</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a><a class="episode" href="https://www.youtube.com/watch?v=w1KsxmOm4gY" data-id="w1KsxmOm4gY"><span class="still "><img class="" alt="" decoding="async" data-src="m/w1KsxmOm4gY.webp?277c946b"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/w1KsxmOm4gY.webp?277c946b"></noscript></span><span class="synopsis">
-<small>2화 주제가 <time>3:22</time></small><strong>열 밤만 더</strong>
-<span>열 밤만 더 기다려 달라고 말한 날, 차 안에 혼자 남은 아빠의 노래.</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a></div>
+<span>매일 같은 시각에 걸려 오는 전화에 딸이 묻는다. “이거 녹음이야?”</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a></div>
+</section>
+<section id="music" aria-labelledby="music-title">
+<div class="imprint"><h2 class="display" id="music-title">음악</h2><p>바다 건너온 노래</p>
+<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="6" stroke-width="7"/></svg></div>
+<div class="record" id="side-A" data-row><div class="heading">
+<h3><span class="side" aria-hidden="true">A</span>오리지널</h3>
+<button type="button" class="btn listen" aria-label="오리지널 이어 듣기"><svg aria-hidden="true"><use href="#i-play"/></svg>이어 듣기</button>
+</div><div class="album"><a class="single-cover" href="https://www.youtube.com/watch?v=iugmXa4AlCI" data-id="iugmXa4AlCI"><span class="number">01</span><span class="sleeve"><img alt="" decoding="async" data-src="m/iugmXa4AlCI.webp?8b0429b5"><noscript><img alt="" decoding="async" loading="lazy" src="m/iugmXa4AlCI.webp?8b0429b5"></noscript></span><strong>Pencil Lines (Take 2)</strong><span class="note">내 인생은 연필로 그었지만, 당신은 잉크로 썼다.</span><time>3:35</time></a><div class="cuts"><a class="cut" href="https://www.youtube.com/watch?v=lxE3Ja65tqU" data-id="lxE3Ja65tqU"><span class="number">02</span><span class="sleeve"><img alt="" decoding="async" data-src="m/lxE3Ja65tqU.webp?ada084ed"><noscript><img alt="" decoding="async" loading="lazy" src="m/lxE3Ja65tqU.webp?ada084ed"></noscript></span><strong>Harbor Light</strong><span class="note">낯선 거리에서, 주머니 속 편지를 두 번 읽는다.</span><time>3:34</time></a><a class="cut" href="https://www.youtube.com/watch?v=61ZfH0GFNuQ" data-id="61ZfH0GFNuQ"><span class="number">03</span><span class="sleeve"><img alt="" decoding="async" data-src="m/61ZfH0GFNuQ.webp?120096d1"><noscript><img alt="" decoding="async" loading="lazy" src="m/61ZfH0GFNuQ.webp?120096d1"></noscript></span><strong>Paper Satellites</strong><span class="note">마음을 비행기로 접어 비바람 속에 띄웠다.</span><time>3:04</time></a><a class="cut" href="https://www.youtube.com/watch?v=Va6nboknUmY" data-id="Va6nboknUmY"><span class="number">04</span><span class="sleeve"><img alt="" decoding="async" data-src="m/Va6nboknUmY.webp?8aa031c8"><noscript><img alt="" decoding="async" loading="lazy" src="m/Va6nboknUmY.webp?8aa031c8"></noscript></span><strong>Not Your Maybe</strong><span class="note">&quot;언젠가&quot;도 &quot;봐서&quot;도 이제 그만.</span><time>3:15</time></a><a class="cut" href="https://www.youtube.com/watch?v=ZjA3SCB6BC0" data-id="ZjA3SCB6BC0"><span class="number">05</span><span class="sleeve"><img alt="" decoding="async" data-src="m/ZjA3SCB6BC0.webp?89bed773"><noscript><img alt="" decoding="async" loading="lazy" src="m/ZjA3SCB6BC0.webp?89bed773"></noscript></span><strong>Brand New Beginning</strong><span class="note">커튼을 활짝 열고, 햇빛을 조금 들였다.</span><time>3:54</time></a><a class="cut" href="https://www.youtube.com/watch?v=84B1pGBmL7Q" data-id="84B1pGBmL7Q"><span class="number">06</span><span class="sleeve"><img alt="" decoding="async" data-src="m/84B1pGBmL7Q.webp?659b8f18"><noscript><img alt="" decoding="async" loading="lazy" src="m/84B1pGBmL7Q.webp?659b8f18"></noscript></span><strong>Here Comes a New Beginning</strong><span class="note">완벽한 때를 기다리는 건 끝났다.</span><time>3:52</time></a><a class="cut" href="https://www.youtube.com/watch?v=MBLXa1yl-eY" data-id="MBLXa1yl-eY"><span class="number">07</span><span class="sleeve"><img alt="" decoding="async" data-src="m/MBLXa1yl-eY.webp?a2480de9"><noscript><img alt="" decoding="async" loading="lazy" src="m/MBLXa1yl-eY.webp?a2480de9"></noscript></span><strong>Pencil Lines (Take 1)</strong><span class="note">가야금과 기타가 나란히 걷는 첫 번째 판.</span><time>4:13</time></a></div></div></div><div class="record" id="side-B" data-row><div class="heading">
+<h3><span class="side" aria-hidden="true">B</span>영화가 남긴 노래</h3>
+<button type="button" class="btn listen" aria-label="영화가 남긴 노래 이어 듣기"><svg aria-hidden="true"><use href="#i-play"/></svg>이어 듣기</button>
+<div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+<button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div><div class="track" tabindex="0" role="group" aria-label="영화가 남긴 노래"><a class="soundtrack" href="https://www.youtube.com/watch?v=ScIDy1hvM9U" data-id="ScIDy1hvM9U"><span class="sleeve"><img alt="" decoding="async" data-src="m/ScIDy1hvM9U.webp?ef217660"><noscript><img alt="" decoding="async" loading="lazy" src="m/ScIDy1hvM9U.webp?ef217660"></noscript></span><small>뮤직비디오<time>3:46</time></small><strong>표 뒷면</strong><span class="note">열다섯 시간 떨어진 아빠와 딸이 주고받는 종이 표 한 장.</span></a><a class="soundtrack" href="https://www.youtube.com/watch?v=w1KsxmOm4gY" data-id="w1KsxmOm4gY"><span class="sleeve"><img alt="" decoding="async" data-src="m/w1KsxmOm4gY.webp?3203bcaa"><noscript><img alt="" decoding="async" loading="lazy" src="m/w1KsxmOm4gY.webp?3203bcaa"></noscript></span><small>뮤직비디오<time>3:23</time></small><strong>열 밤만 더</strong><span class="note">열 밤만 더 기다려 달라고 말한 날, 차 안에 혼자 남은 아빠의 노래.</span></a><a class="soundtrack" href="https://www.youtube.com/watch?v=I6-jmGaOqvs" data-id="I6-jmGaOqvs"><span class="sleeve"><img alt="" decoding="async" data-src="m/I6-jmGaOqvs.webp?c069c578"><noscript><img alt="" decoding="async" loading="lazy" src="m/I6-jmGaOqvs.webp?c069c578"></noscript></span><small>노래<time>3:23</time></small><strong>몇 밤이야</strong><span class="note">봄이가 잠들 때까지 부르는 자장가.</span></a><a class="soundtrack" href="https://www.youtube.com/watch?v=btT2iPfdmbA" data-id="btT2iPfdmbA"><span class="sleeve"><img alt="" decoding="async" data-src="m/btT2iPfdmbA.webp?7f39d844"><noscript><img alt="" decoding="async" loading="lazy" src="m/btT2iPfdmbA.webp?7f39d844"></noscript></span><small>연주곡<time>4:01</time></small><strong>아침 여덟 시의 식탁</strong><span class="note">반찬은 다 놓였는데, 그릇 하나가 비어 있다.</span></a><a class="soundtrack" href="https://www.youtube.com/watch?v=aMHbT4VNufw" data-id="aMHbT4VNufw"><span class="sleeve"><img alt="" decoding="async" data-src="m/aMHbT4VNufw.webp?842b2274"><noscript><img alt="" decoding="async" loading="lazy" src="m/aMHbT4VNufw.webp?842b2274"></noscript></span><small>연주곡<time>3:32</time></small><strong>매표소에 불이 켜지면</strong><span class="note">종이 상자 매표소에 불이 들어온다.</span></a><a class="soundtrack" href="https://www.youtube.com/watch?v=jLoM_ZMguP4" data-id="jLoM_ZMguP4"><span class="sleeve"><img alt="" decoding="async" data-src="m/jLoM_ZMguP4.webp?7179e461"><noscript><img alt="" decoding="async" loading="lazy" src="m/jLoM_ZMguP4.webp?7179e461"></noscript></span><small>연주곡<time>2:25</time></small><strong>Fifteen Hours Apart</strong><span class="note">한국과 멕시코, 열다섯 시간 사이.</span></a></div></div>
 </section>
 </main>
 <footer>
 <a id="goods" href="https://leecw0105-sudo.github.io/danga-notes/links/" aria-label="살림템 모음. 제휴 링크가 있는 페이지예요. 구매하시면 일정액의 수수료를 받습니다."><b>살림템 모음</b><small>제휴 링크</small><span>제휴 링크가 있는 페이지예요. 구매하시면 일정액의 수수료를 받습니다.</span><svg aria-hidden="true"><use href="#i-out"/></svg></a>
 <div class="foot"><a href="https://www.instagram.com/node.energy/"><svg aria-hidden="true"><use href="#i-insta"/></svg>@node.energy</a><span>오빗웍스 ORBITWORKS</span></div>
 </footer>
-<div id="library" hidden><article id="info-M27EtIjIsks" data-channel="node" data-ig="DhZCtpWNeze" data-video="m/M27EtIjIsks.mp4?6224dffd"><small>숫자로 읽는 에너지</small><h3>원전 20년 계약과 우리 집 전기요</h3><p>원전 계약 소식에서 시작해 우리 집 전기요 두 장의 소비전력을 비교한다.</p></article><article id="info-JO9MeyJtFb0" data-channel="node" data-ig="DhZC5zuPLOF" data-video="m/JO9MeyJtFb0.mp4?fa28baf1"><small>숫자로 읽는 에너지</small><h3>23도를 20도로 낮추면 한 달 2만 원?</h3><p>난방 온도를 3도 낮추면 가스요금은 얼마나 달라질까?</p></article><article id="info-ZqlF_U3efOE" data-channel="node" data-ig="DhZC8xdIl_R" data-video="m/ZqlF_U3efOE.mp4?6d73ebb7"><small>숫자로 읽는 에너지</small><h3>미국 최대 전력망에 생긴 16,313MW 빈틈</h3><p>전기가 모자란 걸까, 미리 계약해 둔 용량이 모자란 걸까?</p></article><article id="info-xcRsqb3AAo4" data-channel="node" data-ig="DhZDCLHsk7O" data-video="m/xcRsqb3AAo4.mp4?0dd5fb84"><small>콘센트 이야기</small><h3>남는 햇빛, 아까워서</h3><p>할머니가 한낮의 햇빛을 장독에 한 국자씩 담아 둔다.</p></article><article id="info-EMA2i4qEuJI" data-channel="node" data-ig="DhZDHwwzwfm" data-video="m/EMA2i4qEuJI.mp4?83d93933"><small>콘센트 이야기</small><h3>한 칸에 한 벌</h3><p>난방을 한 칸 내릴 때마다 스웨터를 한 벌씩 껴입던 아빠가 문틀에 꼈다.</p></article><article id="info-ChTH91asjG0" data-channel="node" data-ig="DhYsBRPMf8i" data-video="m/ChTH91asjG0.mp4?22deb5c7"><small>콘센트 이야기</small><h3>세상에서 제일 싼 택시</h3><p>길 건너까지 가자고 했는데, 택시는 자꾸 같은 분수를 돈다.</p></article><article id="info-DY8mpTwPRuA" data-channel="dots" data-ig="DhZDNyGBuoZ" data-video="m/DY8mpTwPRuA.mp4?23425fcf"><small>도트백과</small><h3>주머니 속 초콜릿이 녹아버린 날</h3><p>초콜릿이 녹은 자리에 팝콘과 날달걀을 올려 봤다.</p></article><article id="info-gWeCKzy5-Cc" data-channel="dots" data-ig="DhZDWdwgmN2" data-video="m/gWeCKzy5-Cc.mp4?3476c544"><small>도트백과</small><h3>3,200년 숨바꼭질, 왕자의 관</h3><p>이집트 사카라의 수직 굴 아래에서 화강암 석관 셋이 발견됐다.</p></article><article id="info-a3Thlb2CBK0" data-channel="dots" data-ig="DhZDcR3zDnB" data-video="m/a3Thlb2CBK0.mp4?72689a53"><small>도트백과</small><h3>집 열쇠만 한 신종, 88년 만에 나왔다</h3><p>콜로라도 산속에서 발견된 작은 땃쥐가 신종으로 밝혀졌다.</p></article><article id="info-KXxFttrB_Rk" data-channel="dots" data-ig="DhZEAgjKM6w" data-video="m/KXxFttrB_Rk.mp4?bee3ab61"><small>도트백과</small><h3>1,500만 년 넘게 못 연 남극 얼음 밑 호수</h3><p>남극 얼음 밑 호수에 닿자마자 물이 솟구쳐 얼어붙었다.</p></article><article id="info-OqvvrrxzKhA" data-channel="dots" data-ig="DhZEuKRNNeg" data-video="m/OqvvrrxzKhA.mp4?df46daf9"><small>도트백과</small><h3>초강력 풀 만들다 망한 날</h3><p>단단히 붙이려던 풀이 가볍게 떼어도 자국 하나 남기지 않았다.</p></article><article id="info-nHvKJlulUVM" data-channel="hong" data-ig="DhZDkTWhOd6" data-video="m/nHvKJlulUVM.mp4?205aa0d2"><small>빈 의자</small><h3>1편, 따라오는 것</h3><p>“하나만 물어보면 되죠.”</p></article><article id="info-gZPTEEwBceE" data-channel="hong" data-ig="DhZDrraT9PI" data-video="m/gZPTEEwBceE.mp4?412bea8a"><small>빈 의자</small><h3>2편, 여기, 아까 지나왔는데</h3><p>“여기, 아까 지나왔는데.”</p></article><article id="info-Jq3Cn8bv9W8" data-channel="hong" data-ig="DhZD1z2tOZ_" data-video="m/Jq3Cn8bv9W8.mp4?f0a2d818"><small>빈 의자</small><h3>3편, 10초 뒤</h3><p>“10초 뒤”라는 말이 들리면, 거기서부터 세어 보세요.</p></article><article id="info-HBDi7U_CqlY" data-channel="orbit" data-ig="DhZD62ZJuCD" data-video="m/HBDi7U_CqlY.mp4?b6fd3702"><small>돌아버리겠네</small><h3>멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</h3><p>이 현장에서 전화가 터지는 곳은 딱 한 군데다.</p></article><article id="info-wJKkBCiWaMU" data-channel="film" data-ig="" data-video="m/wJKkBCiWaMU.mp4?5c67512b"><small>내일은 몇 시예요? · 영화</small><h3>1화 돌아오는 표</h3><p>아빠가 맡긴 표 한 장. 딸은 거실에 종이 매표소를 연다.</p></article><article id="info-99V_jQjYyXo" data-channel="film" data-ig="" data-video="m/99V_jQjYyXo.mp4?b26ca03c"><small>내일은 몇 시예요? · 영화</small><h3>2화 열 밤만 더</h3><p>매일 같은 시각에 걸려 오는 전화에 딸이 묻는다. “이거 녹음이야?”</p></article><article id="info-ScIDy1hvM9U" data-channel="film" data-ig="" data-video="m/ScIDy1hvM9U.mp4?b07a232f"><small>내일은 몇 시예요? · 노래</small><h3>표 뒷면</h3><p>열다섯 시간 떨어진 아빠와 딸이 주고받는 종이 표 한 장.</p></article><article id="info-w1KsxmOm4gY" data-channel="film" data-ig="" data-video="m/w1KsxmOm4gY.mp4?1545ab00"><small>내일은 몇 시예요? · 노래</small><h3>열 밤만 더</h3><p>열 밤만 더 기다려 달라고 말한 날, 차 안에 혼자 남은 아빠의 노래.</p></article></div>
+<div id="library" hidden><article id="info-M27EtIjIsks" data-channel="node" data-ig="DhZCtpWNeze" data-video="m/M27EtIjIsks.mp4?6224dffd"><small>숫자로 읽는 에너지</small><h3>원전 20년 계약과 우리 집 전기요</h3><p>원전 계약 소식에서 시작해 우리 집 전기요 두 장의 소비전력을 비교한다.</p></article><article id="info-JO9MeyJtFb0" data-channel="node" data-ig="DhZC5zuPLOF" data-video="m/JO9MeyJtFb0.mp4?fa28baf1"><small>숫자로 읽는 에너지</small><h3>23도를 20도로 낮추면 한 달 2만 원?</h3><p>난방 온도를 3도 낮추면 가스요금은 얼마나 달라질까?</p></article><article id="info-ZqlF_U3efOE" data-channel="node" data-ig="DhZC8xdIl_R" data-video="m/ZqlF_U3efOE.mp4?6d73ebb7"><small>숫자로 읽는 에너지</small><h3>미국 최대 전력망에 생긴 16,313MW 빈틈</h3><p>전기가 모자란 걸까, 미리 계약해 둔 용량이 모자란 걸까?</p></article><article id="info-xcRsqb3AAo4" data-channel="node" data-ig="DhZDCLHsk7O" data-video="m/xcRsqb3AAo4.mp4?0dd5fb84"><small>콘센트 이야기</small><h3>남는 햇빛, 아까워서</h3><p>할머니가 한낮의 햇빛을 장독에 한 국자씩 담아 둔다.</p></article><article id="info-EMA2i4qEuJI" data-channel="node" data-ig="DhZDHwwzwfm" data-video="m/EMA2i4qEuJI.mp4?83d93933"><small>콘센트 이야기</small><h3>한 칸에 한 벌</h3><p>난방을 한 칸 내릴 때마다 스웨터를 한 벌씩 껴입던 아빠가 문틀에 꼈다.</p></article><article id="info-ChTH91asjG0" data-channel="node" data-ig="DhYsBRPMf8i" data-video="m/ChTH91asjG0.mp4?22deb5c7"><small>콘센트 이야기</small><h3>세상에서 제일 싼 택시</h3><p>길 건너까지 가자고 했는데, 택시는 자꾸 같은 분수를 돈다.</p></article><article id="info-DY8mpTwPRuA" data-channel="dots" data-ig="DhZDNyGBuoZ" data-video="m/DY8mpTwPRuA.mp4?23425fcf"><small>도트백과</small><h3>주머니 속 초콜릿이 녹아버린 날</h3><p>초콜릿이 녹은 자리에 팝콘과 날달걀을 올려 봤다.</p></article><article id="info-gWeCKzy5-Cc" data-channel="dots" data-ig="DhZDWdwgmN2" data-video="m/gWeCKzy5-Cc.mp4?3476c544"><small>도트백과</small><h3>3,200년 숨바꼭질, 왕자의 관</h3><p>이집트 사카라의 수직 굴 아래에서 화강암 석관 셋이 발견됐다.</p></article><article id="info-a3Thlb2CBK0" data-channel="dots" data-ig="DhZDcR3zDnB" data-video="m/a3Thlb2CBK0.mp4?72689a53"><small>도트백과</small><h3>집 열쇠만 한 신종, 88년 만에 나왔다</h3><p>콜로라도 산속에서 발견된 작은 땃쥐가 신종으로 밝혀졌다.</p></article><article id="info-KXxFttrB_Rk" data-channel="dots" data-ig="DhZEAgjKM6w" data-video="m/KXxFttrB_Rk.mp4?bee3ab61"><small>도트백과</small><h3>1,500만 년 넘게 못 연 남극 얼음 밑 호수</h3><p>남극 얼음 밑 호수에 닿자마자 물이 솟구쳐 얼어붙었다.</p></article><article id="info-OqvvrrxzKhA" data-channel="dots" data-ig="DhZEuKRNNeg" data-video="m/OqvvrrxzKhA.mp4?df46daf9"><small>도트백과</small><h3>초강력 풀 만들다 망한 날</h3><p>단단히 붙이려던 풀이 가볍게 떼어도 자국 하나 남기지 않았다.</p></article><article id="info-nHvKJlulUVM" data-channel="hong" data-ig="DhZDkTWhOd6" data-video="m/nHvKJlulUVM.mp4?205aa0d2"><small>빈 의자</small><h3>1편, 따라오는 것</h3><p>“하나만 물어보면 되죠.”</p></article><article id="info-gZPTEEwBceE" data-channel="hong" data-ig="DhZDrraT9PI" data-video="m/gZPTEEwBceE.mp4?412bea8a"><small>빈 의자</small><h3>2편, 여기, 아까 지나왔는데</h3><p>“여기, 아까 지나왔는데.”</p></article><article id="info-Jq3Cn8bv9W8" data-channel="hong" data-ig="DhZD1z2tOZ_" data-video="m/Jq3Cn8bv9W8.mp4?f0a2d818"><small>빈 의자</small><h3>3편, 10초 뒤</h3><p>“10초 뒤”라는 말이 들리면, 거기서부터 세어 보세요.</p></article><article id="info-HBDi7U_CqlY" data-channel="orbit" data-ig="DhZD62ZJuCD" data-video="m/HBDi7U_CqlY.mp4?b6fd3702"><small>돌아버리겠네</small><h3>멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</h3><p>이 현장에서 전화가 터지는 곳은 딱 한 군데다.</p></article><article id="info-wJKkBCiWaMU" data-channel="film" data-ig="" data-video="m/wJKkBCiWaMU.mp4?5c67512b"><small>내일은 몇 시예요? · 영화</small><h3>1화 돌아오는 표</h3><p>아빠가 맡긴 표 한 장. 딸은 거실에 종이 매표소를 연다.</p></article><article id="info-99V_jQjYyXo" data-channel="film" data-ig="" data-video="m/99V_jQjYyXo.mp4?b26ca03c"><small>내일은 몇 시예요? · 영화</small><h3>2화 열 밤만 더</h3><p>매일 같은 시각에 걸려 오는 전화에 딸이 묻는다. “이거 녹음이야?”</p></article><article id="info-iugmXa4AlCI" data-channel="music"><small>오리지널 · 노래</small><h3>Pencil Lines (Take 2)</h3><p>내 인생은 연필로 그었지만, 당신은 잉크로 썼다.</p></article><article id="info-lxE3Ja65tqU" data-channel="music"><small>오리지널 · 노래</small><h3>Harbor Light</h3><p>낯선 거리에서, 주머니 속 편지를 두 번 읽는다.</p></article><article id="info-61ZfH0GFNuQ" data-channel="music"><small>오리지널 · 노래</small><h3>Paper Satellites</h3><p>마음을 비행기로 접어 비바람 속에 띄웠다.</p></article><article id="info-Va6nboknUmY" data-channel="music"><small>오리지널 · 노래</small><h3>Not Your Maybe</h3><p>&quot;언젠가&quot;도 &quot;봐서&quot;도 이제 그만.</p></article><article id="info-ZjA3SCB6BC0" data-channel="music"><small>오리지널 · 노래</small><h3>Brand New Beginning</h3><p>커튼을 활짝 열고, 햇빛을 조금 들였다.</p></article><article id="info-84B1pGBmL7Q" data-channel="music"><small>오리지널 · 노래</small><h3>Here Comes a New Beginning</h3><p>완벽한 때를 기다리는 건 끝났다.</p></article><article id="info-MBLXa1yl-eY" data-channel="music"><small>오리지널 · 노래</small><h3>Pencil Lines (Take 1)</h3><p>가야금과 기타가 나란히 걷는 첫 번째 판.</p></article><article id="info-ScIDy1hvM9U" data-channel="music"><small>영화가 남긴 노래 · 뮤직비디오</small><h3>표 뒷면</h3><p>열다섯 시간 떨어진 아빠와 딸이 주고받는 종이 표 한 장.</p></article><article id="info-w1KsxmOm4gY" data-channel="music"><small>영화가 남긴 노래 · 뮤직비디오</small><h3>열 밤만 더</h3><p>열 밤만 더 기다려 달라고 말한 날, 차 안에 혼자 남은 아빠의 노래.</p></article><article id="info-I6-jmGaOqvs" data-channel="music"><small>영화가 남긴 노래 · 노래</small><h3>몇 밤이야</h3><p>봄이가 잠들 때까지 부르는 자장가.</p></article><article id="info-btT2iPfdmbA" data-channel="music"><small>영화가 남긴 노래 · 연주곡</small><h3>아침 여덟 시의 식탁</h3><p>반찬은 다 놓였는데, 그릇 하나가 비어 있다.</p></article><article id="info-aMHbT4VNufw" data-channel="music"><small>영화가 남긴 노래 · 연주곡</small><h3>매표소에 불이 켜지면</h3><p>종이 상자 매표소에 불이 들어온다.</p></article><article id="info-jLoM_ZMguP4" data-channel="music"><small>영화가 남긴 노래 · 연주곡</small><h3>Fifteen Hours Apart</h3><p>한국과 멕시코, 열다섯 시간 사이.</p></article></div>
 <dialog id="player" aria-labelledby="watch-title" aria-describedby="watch-line">
 <button id="dismiss" class="circle" aria-label="재생창 닫기" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button>
 <div id="screen"></div>
@@ -702,7 +760,7 @@ strips.forEach(track => {
   if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
   e.preventDefault();
   const dir = e.key === 'ArrowRight' ? 1 : -1;
-  const at = e.target.closest('.tile,.panel');
+  const at = e.target.closest('a[data-id],.panel');
   if (!at && track.classList.contains('panels') && wide.matches) {
     $('.select',selected).focus({preventScroll:true});
     return;
@@ -793,7 +851,7 @@ function display(id) {
   const source = inRow(id,row) || all('a[data-id]').find(a => a.dataset.id === id);
   const group = $('small',entry).textContent;
   const title = $('h3',entry).textContent;
-  const song = group.endsWith(' · 노래');
+  const song = entry.dataset.channel === 'music';
   player.className = entry.dataset.channel + (song ? ' song' : '');
   $('#watch-category').textContent = group;
   $('#watch-title').textContent = title;
@@ -804,6 +862,8 @@ function display(id) {
   $('#ig').href = ig ? 'https://www.instagram.com/reel/' + encodeURIComponent(ig) + '/' : '';
   const ids = row ? all('[data-id]',row).map(a=>a.dataset.id) : [id];
   const i = ids.indexOf(id);
+  $('#prev').lastChild.textContent = song ? '이전 곡' : '앞 편';
+  $('#next').firstChild.textContent = song ? '다음 곡' : '다음 편';
   $('.siblings').hidden = ids.length < 2;
   function adjacent(btn, target) {
     btn.disabled = !target;
@@ -828,6 +888,7 @@ function display(id) {
   frame.allowFullscreen = true;
   frame.referrerPolicy = 'strict-origin-when-cross-origin';
   frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0';
+  if (song && i + 1 < ids.length) frame.src += '&playlist=' + ids.slice(i + 1).join(',');
   screen.replaceChildren(frame);
   player.scrollTop = 0;
   close.focus({preventScroll:true});
@@ -859,14 +920,15 @@ function dismiss() {
   }
 }
 document.addEventListener('click', e => {
-  const a = e.target.closest('a[data-id]');
-  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey ||
+  const trigger = e.target.closest('a[data-id],.listen');
+  if (!trigger || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey ||
       typeof player.showModal !== 'function') return;
   e.preventDefault();
-  const parent = a.closest('[data-row]');
+  const parent = trigger.closest('[data-row]');
+  const a = trigger.matches('.listen') ? $('a[data-id]',parent) : trigger;
   history.pushState({fromHub:true,rowId:parent ? parent.id : ''},'','#v='+a.dataset.id);
   display(a.dataset.id);
-  lastFocus = a;
+  lastFocus = trigger;
 });
 close.onclick = dismiss;
 player.addEventListener('cancel', e => { e.preventDefault(); dismiss(); });

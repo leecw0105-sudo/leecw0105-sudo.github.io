@@ -2,169 +2,892 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>오빗웍스 ORBITWORKS</title>
-<meta name="description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네. 다섯 갈래 쇼츠를 한곳에서.">
-<meta name="theme-color" content="#050505">
+<meta name="description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네, 영화와 노래. 매일 다른 세계 한 편, 한곳에서.">
+<meta name="theme-color" content="#090a0e">
 <link rel="canonical" href="https://leecw0105-sudo.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leecw0105-sudo.github.io/">
 <meta property="og:title" content="오빗웍스 ORBITWORKS">
-<meta property="og:description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네. 다섯 갈래 쇼츠를 한곳에서.">
-<meta property="og:image" content="https://leecw0105-sudo.github.io/img/og.jpg?e3f4d648">
+<meta property="og:description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네, 영화와 노래. 매일 다른 세계 한 편, 한곳에서.">
+<meta property="og:image" content="https://leecw0105-sudo.github.io/img/og.jpg?3f518f56">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050505'/%3E%3Ccircle cx='11' cy='16' r='3.5' fill='%23c8ff2e'/%3E%3Ccircle cx='21' cy='16' r='3.5' fill='%23c8ff2e'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%23090a0e'/%3E%3Cg stroke='%23f3e2c0' fill='none' stroke-width='2.4'%3E%3Ccircle cx='24' cy='24' r='12'/%3E%3Cellipse cx='24' cy='24' rx='21' ry='6' transform='rotate(-32 24 24)'/%3E%3C/g%3E%3C/svg%3E">
 <style>
-@font-face{font-family:hub;src:url(font/hub.woff?bf35a39e) format('woff');font-display:swap}
-@font-face{font-family:goods;src:url(font/goods.woff?0c3811c2) format('woff');font-display:swap}
-@font-face{font-family:node;src:url(font/node.woff?3581c641) format('woff');font-display:swap}
-@font-face{font-family:dots;src:url(font/dots.woff?637c7576) format('woff');font-display:swap}
-@font-face{font-family:orbit;src:url(font/orbit.woff?6c0b6c9f) format('woff');font-display:swap;font-weight:200 900}
-@font-face{font-family:hong;src:url(font/hong.woff?171a016d) format('woff');font-display:swap}
-*{box-sizing:border-box;margin:0}
-html{-webkit-text-size-adjust:100%}
-body{background:#050505;color:#fff;font-family:"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent}
-a{color:inherit;text-decoration:none}
-header{position:relative;z-index:2;padding:34px 24px 0}
-h1{font:400 74px/1 hub,serif;letter-spacing:-.02em;-webkit-text-stroke:2px}
-h1 i{display:block;font-style:normal;font-size:27px;letter-spacing:.115em;margin:12px 0 0 3px;color:#c8ff2e;-webkit-text-stroke:1.2px}
-header p{margin:18px 0 0 3px;font-size:16px;color:#d8d5cf}
-
-/* 장면: 그림이 화면 끝까지 차고, 컷처럼 바로 이어진다 */
-.scene{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;background:var(--bg);color:var(--ink)}
-.scene picture,.scene img{display:block;width:100%;height:auto}
-.scene picture{position:relative;z-index:-1;overflow:hidden}
-.scene picture:after{content:"";position:absolute;inset:-1px 0;background:var(--veil)}
-.go{display:block;padding:0 24px}
-.go:after{content:"";position:absolute;inset:0;z-index:1}
-h2{font-weight:400;font-size:20px;line-height:1.2}
-.go p{font-size:52px;line-height:1.1;margin-top:10px}
-.go span{display:block}.go i{font-style:normal}
-.reel{position:relative;z-index:2;align-self:flex-start;display:flex;gap:13px;align-items:flex-start;min-height:52px;margin:14px 0 0;padding:14px 24px 14px;font-size:20px;line-height:1.35}
-.reel svg{flex:none;width:13px;height:15px;margin-top:.32em;fill:var(--hot)}
-.reel small{display:block;font-size:15px;opacity:.82;margin-top:3px}
-.more{position:relative;z-index:2;margin:0 24px;font-size:17px}
-.more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:11px;min-height:48px;padding-right:18px}
-.more summary::-webkit-details-marker{display:none}
-.more summary:before{content:"";width:9px;height:9px;margin:0 2px;border:solid var(--hot);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}
-.more[open] summary:before{transform:translateY(2px) rotate(225deg)}
-.more div{padding-bottom:12px}
-.more h3{font-weight:400;font-size:17px;color:var(--hot);margin:16px 0 6px}
-.more a{display:block;padding:12px 0;font-size:18px;line-height:1.4;border-top:1px solid;border-color:color-mix(in srgb,var(--ink) 24%,transparent)}
-a:focus-visible{outline:3px solid var(--hot,#c8ff2e);outline-offset:-3px}
-.go:focus-visible{outline:0}.go:focus-visible:after{outline:3px solid var(--hot);outline-offset:-4px}
-
-.node{--bg:#050505;--ink:#fff;--hot:#c8ff2e;--veil:linear-gradient(#050505,#05050500 22%,#05050500 62%,#050505);font-family:node,sans-serif;margin-top:-84px;padding-bottom:26px}
-.node .go{margin-top:-128px}
-.node .go p{font-size:60px;line-height:1.04;letter-spacing:-.03em}
-.node .go span+span{color:#c8ff2e}
-
-.dots{--bg:#152a46;--ink:#fff;--hot:#ffd23f;--veil:linear-gradient(var(--bg),#152a4600 14%,#152a4600 88%,var(--bg));font-family:dots,monospace;padding:40px 0 24px}
-.dots .go{order:-1}
-.dots h2{color:#ffd23f}
-.dots .go p{font-size:44px;letter-spacing:-.02em;margin-top:14px;white-space:nowrap}
-.dots picture{margin-top:4px}
-.dots .reel{margin-top:4px}
-
-.orbit{--bg:#050a0c;--ink:#f6ecdd;--hot:#e88b4a;--veil:linear-gradient(90deg,#050a0ce0,#050a0cb0 34%,#050a0c00 56%),linear-gradient(#050a0c00 78%,var(--bg));font-family:orbit,serif;font-weight:330;padding-bottom:26px}
-.orbit .go{position:absolute;top:34px;left:22px;padding:0;writing-mode:vertical-rl;text-orientation:upright;display:flex;flex-direction:column}
-.orbit .go:after{inset:-34px -400px -400px -22px}
-.orbit h2{font-weight:500;font-size:17px;letter-spacing:.12em;order:2;color:#e9a06c}
-.orbit .go p{font-size:36px;line-height:1.32;letter-spacing:.04em;margin:0}
-.orbit .go p{word-spacing:-.62em}.orbit .go p i{display:none}
-.orbit .go span+span{margin-top:1.1em}
-.orbit .reel{margin-top:-62px;font-size:21px;font-weight:500}
-
-.snow{--bg:#c3cddb;--ink:#14202f;--hot:#d9480f;--veil:linear-gradient(#c3cddb00 74%,var(--bg) 99%);font-family:snow,cursive;padding-bottom:30px}
-.snow .go{margin-top:-74px;text-align:right;padding-right:28px}
-.snow .go p{font-size:92px;line-height:.86;margin:0;transform:rotate(-3deg);transform-origin:right}
-.snow h2{font-size:34px}
-
-.hong{--bg:#0b0602;--ink:#ffe9ae;--hot:#ffe27a;--veil:linear-gradient(#0b0602d9,#0b060280 22%,#0b060200 40%,#0b060200 80%,var(--bg));font-family:hong,serif;padding-bottom:40px}
-.hong .go{position:absolute;top:44px;left:0;right:0;text-align:center}
-.hong .go:after{inset:-44px 0 -700px}
-.hong .go p{font-size:43px;letter-spacing:.03em;white-space:nowrap}
-.hong .reel{align-self:center;margin-top:-34px;font-size:25px}
-.hong .reel svg{margin-top:.42em}
-.hong .more{text-align:center}.hong .more div{text-align:left}
-
-/* 살림템: 첫 장면의 멀티탭 선이 여기까지 이어진다 */
-.goods{display:block;background:#ece5d6;color:#26211a;padding:0 24px 40px;--hot:#26211a}
-.goods svg{display:block;width:calc(100% + 24px);margin:0 0 22px -24px;height:auto}
-.goods b{font:400 46px/1.1 goods,sans-serif;display:flex;justify-content:space-between;align-items:center}
-.goods b:after{content:"";width:17px;height:17px;border:solid;border-width:5px 5px 0 0;transform:rotate(45deg);margin-right:8px}
-.goods small{display:block;margin-top:12px;font-size:14px;line-height:1.5;color:#554c3f}
-footer{padding:22px 24px 34px;font-size:14px;color:#a8a49c}
-
-@media (max-width:359px){.dots .go p,.hong .go p{font-size:36px}.node .go p{font-size:52px}h1{font-size:62px}}
-@media (min-width:760px){
-header{padding:52px 7vw 0;display:flex;align-items:flex-end;gap:36px}
-h1{font-size:104px}h1 i{font-size:38px}header p{font-size:19px;margin-bottom:6px}
-.scene{display:block;height:clamp(500px,47vw,820px);padding:0;margin:0}
-.scene picture{position:absolute;inset:0}
-.scene img{height:100%;object-fit:cover}
-.scene .go,.scene .reel{position:absolute;left:7vw;right:auto;margin:0;padding:0;text-align:left}
-.scene .go:after{inset:-1000px -2000px}
-.scene .go{bottom:50%}
-.scene .reel{top:calc(50% + 14px);padding:12px 0;max-width:min(26vw,420px);font-size:21px}
-h2{font-size:24px}
-.scene .more{position:absolute;right:4vw;top:22px;margin:0;width:min(33vw,430px);text-align:right}
-.scene .more summary{background:var(--bg);padding:0 18px 0 14px}
-.scene .more[open]{bottom:22px;overflow:auto;text-align:left;padding:0 22px;background:var(--bg)}
-.node{--veil:linear-gradient(#050505,#05050500 22%,#05050500 80%,#050505)}
-.node .go{bottom:55%}.node .reel{top:56%}.node .go p{font-size:clamp(40px,5vw,84px)}
-.dots{--veil:none}.dots .go{bottom:63%}.dots .go p{font-size:clamp(38px,4vw,66px)}.dots .reel{top:61%}
-.dots picture{margin:0}
-.orbit{--veil:linear-gradient(90deg,#050a0cf0,#050a0cc0 32%,#050a0c00 52%)}
-.orbit .go{top:auto;writing-mode:horizontal-tb;display:block}
-.orbit h2{font-size:22px}.orbit .go p{font-size:clamp(38px,4vw,66px);margin-top:14px;word-spacing:0}.orbit .go p i{display:inline}.orbit .go span+span{margin:0}
-.snow{--veil:none}.snow .go{bottom:42%}.snow .go p{font-size:min(7.2vw,140px);margin:0}.snow h2{font-size:40px}
-.hong{--veil:linear-gradient(90deg,#0b0602f0,#0b0602a0 34%,#0b060200 56%)}
-.hong .go{top:auto}.hong .go p{font-size:clamp(42px,4.4vw,72px)}.hong .reel{font-size:26px}
-.goods{padding:0 7vw 56px;display:grid;grid-template-columns:1fr 1fr;column-gap:5vw;align-items:center}
-.goods svg{grid-row:1/3;width:calc(100% + 7vw);margin:0 0 0 -7vw}
-.goods b{font-size:clamp(38px,5vw,64px);align-self:end}.goods small{align-self:start}
-footer{padding:26px 7vw 40px}
+@font-face{font-family:hub;src:url(font/hub.woff?2890bb9b) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:goods;src:url(font/goods.woff?0cc93f98) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:node;src:url(font/node.woff?5fa8dd19) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:dots;src:url(font/dots.woff?0f12de40) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:orbit;src:url(font/orbit.woff?955463c0) format('woff');font-weight:200 900;font-display:swap}
+@font-face{font-family:hong;src:url(font/hong.woff?c52b4226) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:pretendard;src:url(font/body-500.woff?ccd9efb6) format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:pretendard;src:url(font/body-700.woff?587971c3) format('woff');font-weight:700;font-display:swap}
+:root{color-scheme:dark;--ink:#090a0e;--paper:#faf9f6;--cream:#f3e2c0;--accent:var(--cream);--muted:#b9bcc5;--line:#ffffff2b;--pad:max(5.35vw,env(safe-area-inset-left));--gap:12px;--head:calc(67px + env(safe-area-inset-top));--tile:clamp(142px,40vw,222px)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden],dialog:not([open]){display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 18px);background:var(--ink)}
+body{color:var(--paper);font:500 16px/1.5 pretendard,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.018em;-webkit-tap-highlight-color:transparent}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button{appearance:none;font:inherit;background:none;border:0;letter-spacing:inherit}
+a:focus-visible,button:focus-visible,.track:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+svg{display:block;flex:none;width:1.32em;height:1.32em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
+h1,h2,h3,strong,b{font-weight:700}
+h2{font-size:clamp(22px,2.25vw,42px);line-height:1.23;letter-spacing:-.04em}
+.node{--accent:#6fe3b4;--face:node,sans-serif}
+.dots{--accent:#ffd23f;--face:dots,monospace}
+.hong{--accent:#e3b23c;--face:hong,serif}
+.orbit{--accent:#9fc3ff;--face:orbit,serif;--weight:650}
+.film{--accent:#f3e2c0;--face:orbit,serif;--weight:620}
+.display{font-family:var(--face);font-weight:var(--weight,400);line-height:1.28;letter-spacing:-.045em;text-wrap:balance}
+.circle,.btn{display:inline-flex;align-items:center;justify-content:center;flex:none;border:1px solid #ffffff5c;background:#10121770;color:white}
+.circle{width:44px;height:44px;border-radius:50%}
+.btn{min-height:46px;padding:0 1.15em;border-radius:6px;gap:.53em;font-size:15px;font-weight:700;white-space:nowrap}
+.btn svg{width:1.1em;height:1.1em}
+.actions{display:flex;align-items:center;gap:10px}
+.play,.subscribe{background:var(--accent);border-color:transparent;color:#101116}
+.play svg{width:.96em;height:.96em}
+.browse{background:#26282e9c;border-color:#ffffff50;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+/* 상단 */
+header{position:fixed;z-index:6;inset:0 0 auto;height:var(--head);display:flex;align-items:center;justify-content:space-between;padding:env(safe-area-inset-top) var(--pad) 0;isolation:isolate}
+header:before{content:"";position:absolute;inset:0;background:#090a0ef5;opacity:0;transition:opacity .3s;z-index:-1;border-bottom:1px solid #ffffff15}
+header.shade:before{opacity:1}
+.brand,.brand span,nav,nav a{display:flex;align-items:center}
+.brand{gap:9px;width:max-content;line-height:1}
+.brand svg{width:39px;height:39px;stroke:var(--cream);stroke-width:1.9}
+.brand span{align-items:flex-start;flex-direction:column;gap:4px;font:400 24px/1 hub,serif;-webkit-text-stroke:.85px}
+.brand i{font:400 9px/1 hub,serif;letter-spacing:.12em;-webkit-text-stroke:.4px;color:var(--cream)}
+nav{gap:clamp(24px,3vw,64px);font-size:15px;font-weight:700}
+nav a{min-height:44px;gap:7px}
+nav a:not(:first-child){display:none}
+nav a:last-child svg{width:15px;height:15px}
+nav a:first-child svg{width:16px;height:16px}
+/* 첫 장면 */
+#hero{position:relative;height:88vh;height:88svh;min-height:540px;isolation:isolate;overflow:hidden;touch-action:pan-y pinch-zoom}
+.slide,.art,.portrait,.portrait>*{position:absolute;inset:0}
+.slide{isolation:isolate;display:flex;align-items:flex-end;padding:var(--head) var(--pad) clamp(73px,10svh,106px)}
+.slide:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#07080c96 0%,#07080c12 19%,transparent 33%,#090a0e42 48%,#090a0ee0 77%,var(--ink) 100%)}
+.art{display:none;z-index:-3}
+.portrait{z-index:-2}
+.portrait img,.portrait video{object-position:50% 30%}
+.dots .portrait>*{mask-image:linear-gradient(#000 45%,transparent 66%);-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)}
+.lead{width:100%}
+.eyebrow{display:flex;align-items:center;gap:9px;color:var(--accent);font-size:14px;font-weight:700;line-height:1.4;letter-spacing:.035em}
+.eyebrow svg{width:18px;height:18px}
+.lead h2{font-size:clamp(34px,11.8vw,72px);line-height:1.16;margin:13px 0 12px}
+.lead .display{color:var(--paper)}
+.film .lead h2{font-size:clamp(51px,14.2vw,86px);line-height:1.1;letter-spacing:-.066em;color:#fff5e0}
+.hong .lead h2,.dots .lead h2{font-size:clamp(50px,14.2vw,88px)}
+.lead p{font-size:clamp(14px,3.83vw,19px);line-height:1.55;color:#f1eee8;letter-spacing:-.03em;text-wrap:pretty}
+.lead .actions{margin-top:23px}
+.lead .play{min-width:30%}
+.sound{margin-left:auto;border-color:#ffffff69}
+.steps{position:absolute;inset:auto var(--pad) clamp(14px,2.4svh,29px);display:flex;align-items:center;gap:5px;height:44px}
+.bars{display:flex;width:min(67%,350px)}
+.bars button{height:44px;position:relative;flex:1;display:flex;align-items:center}
+.bars button:before,.bars i{content:"";position:absolute;inset:auto 3px;height:3px;border-radius:3px;background:#ffffff45}
+.bars i{background:var(--paper);transform:scaleX(0);transform-origin:left}
+.bars button[aria-pressed=true] i{transform:scaleX(1)}
+.stepnum{display:flex;gap:5px;align-items:center;margin-left:auto;color:#babcc2;font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.035em}
+.stepnum b{color:#fff}
+.stepnum span{opacity:.55}
+#pause{width:40px;height:44px;display:grid;place-items:center;margin-right:-10px}
+#pause svg{width:16px;height:16px}
+#pause:not(.paused) .resume,#pause.paused .halt{display:none}
+/* 가로 줄 */
+.shelf,#channels,#cinema{margin-top:clamp(38px,5.2vw,88px);position:relative}
+#top{margin-top:clamp(6px,1.3svh,16px)}
+.heading,.single>h2,#channels>h2{margin:0 var(--pad)}
+.heading{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+.top-ten{font-size:.75em;letter-spacing:.025em;margin-left:.22em;color:var(--cream);white-space:nowrap}
+h2 small{display:block;margin-top:5px;font:500 14px/1.45 pretendard,sans-serif;color:var(--muted);letter-spacing:-.015em}
+h2 .source{display:inline;font-size:.54em;margin-left:.55em;letter-spacing:0;vertical-align:middle}
+.series h2{color:var(--accent);font-size:clamp(25px,2.46vw,44px)}
+.arrows{gap:9px;display:none}
+.arrows button{background:transparent;width:38px;height:38px;border-color:#ffffff38}
+.arrows button:disabled{opacity:.28;cursor:default}
+.track,.panels{display:flex;align-items:stretch;overflow-x:auto;gap:var(--gap);padding:0 var(--pad);scroll-padding-inline:var(--pad);scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar,.panels::-webkit-scrollbar{display:none}
+.track{padding-block:calc(var(--tile)*.13);margin:calc(16px - var(--tile)*.13) 0 calc(var(--tile)*-.13)}
+.track:focus-visible{outline-offset:-2px}
+.tile{position:relative;flex:none;scroll-snap-align:start;display:flex;align-items:flex-end;isolation:isolate;min-width:0}
+.tile:focus-visible{outline:0}
+.tile:focus-visible .card{outline:2px solid var(--accent);outline-offset:3px}
+.card{position:relative;display:block;isolation:isolate;width:var(--tile);aspect-ratio:9/16;overflow:hidden;border-radius:7px;background:#191b22;transition:transform .32s cubic-bezier(.19,.75,.26,1)}
+.still,.still img,.still video,.card:after,.panel:after,.feature:after{position:absolute;inset:0}
+.still{display:block;overflow:hidden;z-index:-2}
+.still video,.portrait video{opacity:0;transition:opacity .24s}
+video.ready{opacity:1}
+.card:after{content:"";z-index:-1;border-radius:inherit;border:1px solid #ffffff1c;background:linear-gradient(180deg,transparent 33%,#07080b20 48%,#08090dd9 80%,#08090dfc)}
+.dots .card:after,.node .card:after{background:linear-gradient(transparent 42%,#090a0e50 57%,#090a0ef2 78%,#090a0e)}
+.dots .still{mask-image:linear-gradient(#000 50%,transparent 69%);-webkit-mask-image:linear-gradient(#000 50%,transparent 69%)}
+.caption{position:absolute;inset:auto 9% 6%;display:flex;flex-direction:column;gap:6px}
+.caption small{color:var(--accent);font-size:clamp(11px,1vw,16px);line-height:1.25;font-weight:700}
+.caption strong{font-size:clamp(15px,4.22vw,23px);line-height:1.32}
+.hong .caption strong{font-size:clamp(18px,4.9vw,25px)}
+.new{position:absolute;top:10px;left:10px;padding:3px 7px;color:#0e1014;background:var(--accent);border-radius:3px;font-size:11px;font-weight:700}
+#top .track{gap:calc(var(--gap)*1.35)}
+.rank{font:700 calc(var(--tile)*1.43)/.86 pretendard,sans-serif;letter-spacing:-.085em;color:transparent;-webkit-text-stroke:1.5px #989eaa;margin:0 calc(var(--tile)*-.36) 0 -.047em;white-space:nowrap;user-select:none}
+.tile:first-child .rank{margin-right:calc(var(--tile)*-.29)}
+.tile:nth-child(10) .rank{letter-spacing:-.12em;margin-left:-.11em}
+.single h2,#channels>h2{margin-bottom:18px}
+.feature{position:relative;display:flex;align-items:flex-end;margin:0 var(--pad);min-height:clamp(354px,65vw,480px);isolation:isolate;overflow:hidden;border-radius:8px;background:#141820}
+.feature .still{left:18%}
+.feature .still img,.feature video{object-position:50% 22%}
+.feature:after{content:"";z-index:-1;background:linear-gradient(90deg,#10141b 17%,transparent 59%),linear-gradient(transparent 27%,#0c1017ec 81%)}
+.feature-copy{display:flex;align-items:flex-start;flex-direction:column;gap:12px;padding:clamp(20px,5vw,86px);width:100%}
+.feature-copy strong{font-size:clamp(23px,6vw,50px);line-height:1.4}
+.feature-copy>span{font-size:clamp(14px,1.35vw,20px);color:#d4d8e1}
+.feature-copy .play{margin-top:7px;padding-inline:26px}
+/* 채널 */
+.panels{gap:14px;padding-block:4px;scroll-snap-type:x mandatory}
+.panel{position:relative;display:flex;flex-direction:column;justify-content:flex-end;flex:0 0 min(81vw,452px);min-height:clamp(408px,117vw,590px);isolation:isolate;border-radius:7px;overflow:hidden;scroll-snap-align:start;padding:clamp(17px,5vw,29px);background:#13151b}
+.panel img{position:absolute;inset:0;z-index:-2;object-position:50% 35%}
+.panel:after{content:"";z-index:-1;border:1px solid #ffffff1c;border-radius:inherit;background:linear-gradient(transparent 23%,#07090c9c 55%,#07090cfa 87%)}
+.select{display:flex;align-items:center;text-align:left;justify-content:space-between;gap:7px;width:100%;font-size:clamp(25px,7.4vw,38px);color:var(--accent)}
+.panel:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.select svg{width:22px;height:22px;display:none}
+.select:after{content:"";position:absolute;inset:0}
+.more{position:relative}
+.more p{color:#f3f2ef;margin-top:9px;font-size:16px}
+.more small{color:var(--muted);white-space:nowrap;font-size:13px}
+.more p small:before{content:"";display:inline-block;height:10px;border-left:1px solid #ffffff65;margin:0 10px}
+.latest{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);margin-top:16px;padding:13px 0;font-size:14px;line-height:1.35}
+.latest svg{width:12px;height:12px;margin-left:auto}
+.more .btn{flex:1;padding:0 7px;font-size:14px;gap:4px}
+.visit{border-color:var(--line)}
+/* 영화와 링크 */
+#cinema{margin-inline:var(--pad);border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#131211}
+.marquee{position:relative;isolation:isolate;display:flex;justify-content:flex-end;align-items:flex-start;flex-direction:column;min-height:252px;padding:25px 6%}
+.marquee img,.marquee:after{position:absolute;inset:0;z-index:-2}
+.marquee:after{content:"";z-index:-1;background:linear-gradient(transparent 17%,#131211 100%)}
+.marquee h2{font-size:clamp(28px,7.9vw,52px);color:var(--cream);margin-top:8px}
+.episode-list{padding:0 6% 10px}
+.episode{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding:18px 0}
+.episode .still{position:relative;flex:0 0 58px;aspect-ratio:9/16;border-radius:4px;z-index:0;background:#211e1b}
+.episode svg{margin-left:auto;width:14px;height:14px;color:var(--cream)}
+.synopsis{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#c0bdb6;line-height:1.5}
+.synopsis small{font-size:12px;color:var(--cream)}
+time{margin-left:8px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.synopsis strong{font-size:18px;line-height:1.25;color:var(--paper)}
+footer{margin:clamp(42px,5vw,96px) var(--pad) 0;padding-bottom:calc(40px + env(safe-area-inset-bottom));font-size:13px;color:#a7aab4}
+#goods{display:flex;gap:12px;align-items:center;margin-bottom:23px;border-block:1px solid var(--line);padding:22px 0;color:var(--paper)}
+#goods b{font:400 23px/1.2 goods,sans-serif}
+#goods small{font-size:11px;border:1px solid #ffffff40;border-radius:3px;padding:2px 6px;color:#c5c6cc;white-space:nowrap}
+#goods span{display:none}
+#goods svg{margin-left:auto;width:22px;height:22px}
+.foot,.foot a{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}
+.foot a{min-height:44px}
+/* 재생창 */
+html.watching,html.watching body{overflow:hidden}
+dialog{background:#101218;color:var(--paper);border:1px solid var(--line);width:min(94vw,450px);max-width:none;max-height:94vh;max-height:94dvh;margin:auto;border-radius:8px;overscroll-behavior:contain}
+dialog::backdrop{background:#020305e0;backdrop-filter:blur(10px)}
+#dismiss{position:absolute;right:12px;top:12px;z-index:1;background:#090a0eca}
+#screen{display:grid;place-items:center;background:black;min-height:160px}
+iframe{display:block;border:0;width:100%;height:min(63vh,166vw);height:min(63dvh,166vw);background:black}
+#player.song iframe{height:auto;aspect-ratio:16/9}
+.context{padding:21px}
+.context small{color:var(--accent);font-size:14px;font-weight:700}
+.context h2{font-size:clamp(22px,4.9vw,29px);margin:7px 0 11px}
+.context p{font-size:15px;line-height:1.55;color:#dbdce2}
+.dest,.siblings,.dest a,.siblings button{display:flex;align-items:center;gap:8px}
+.dest{gap:18px;margin-top:12px;flex-wrap:wrap}
+.dest a{min-height:44px;font-size:14px;font-weight:700;gap:3px}
+.dest svg{width:15px;height:15px}
+.siblings{margin-top:10px;padding-top:12px;justify-content:space-between;border-top:1px solid var(--line)}
+.siblings button{min-height:44px;font-size:14px}
+.siblings button:disabled{opacity:.34}
+@media (max-width:819px) and (orientation:portrait){
+  #dismiss{position:sticky;display:flex;margin:0 12px -44px auto;top:12px}
+  iframe{height:clamp(220px,94dvh - 265px,63dvh)}
+  .context{padding:18px 19px}
+  .dest,.siblings{margin-top:7px}
+  .siblings{padding-top:6px}
 }
-@media (min-width:760px) and (max-width:1100px){.snow .go p{font-size:6vw}}
-@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
-.scene img{transform-origin:50% 40%;animation:push linear both;animation-timeline:view()}
-@keyframes push{from{transform:scale(1.07)}60%,to{transform:none}}}}
+@media(max-width:360px){
+  .btn{padding-inline:12px;font-size:14px}.actions{gap:7px}.lead p{font-size:13px}
+  .context{padding:16px}.dest{gap:12px}.dest a{font-size:13px}.more .btn{font-size:13px}
+  .panel{flex-basis:85vw}.rank{-webkit-text-stroke-width:1px}
+}
+@media(min-width:600px){
+  :root{--tile:clamp(170px,27vw,230px);--gap:16px}
+  .lead .btn{min-width:150px;font-size:17px;height:52px}
+  .lead p{font-size:19px}
+  .bars{width:310px}.stepnum{margin-left:16px}
+  .feature-copy{max-width:65%}.feature .still{left:48%}
+  .feature:after{background:linear-gradient(90deg,#10141b 47%,transparent 80%)}
+  .caption strong{font-size:clamp(17px,2.6vw,22px)}
+  .panel{flex-basis:47%}.marquee{min-height:330px}
+  .synopsis{font-size:15px}.synopsis strong{font-size:21px}
+  .episode{gap:22px}.episode .still{flex-basis:71px}
+  h2 small{display:inline;margin-left:12px;font-size:16px}
+  #goods span{display:inline;color:#a7aab4;margin-left:12px}
+}
+@media(min-width:900px){
+  :root{--pad:5.55vw;--tile:clamp(170px,15.3vw,314px);--head:90px;--gap:clamp(15px,1.4vw,34px)}
+  .brand svg{width:47px;height:47px}.brand span{font-size:29px}.brand i{font-size:10.7px}
+  nav a:not(:first-child){display:flex}nav a:first-child svg{display:none}
+  #hero{height:94vh;height:94svh;min-height:610px;max-height:80vw}
+  .art{display:block;object-position:center 46%}
+  .portrait{left:auto;width:min(60vw,79svh);min-width:42vw;right:2.5%;mask-image:linear-gradient(90deg,transparent,#000 25%,#000 76%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%,#000 76%,transparent)}
+  .portrait img,.portrait video{object-position:center 26%}
+  .film .portrait>*{object-position:center 32%}
+  .dots .portrait>*{object-position:center 34%}
+  .slide:after{background:linear-gradient(0deg,#090a0e 0%,#090a0e9c 17%,transparent 51%,#090a0e0d 76%,#090a0e9e),linear-gradient(90deg,#090a0ed4,#090a0e84 36%,transparent 67%,transparent 86%,#090a0e6e)}
+  .slide{padding-bottom:clamp(124px,16svh,190px)}
+  .lead h2,.film .lead h2,.hong .lead h2,.dots .lead h2{font-size:clamp(56px,6.45vw,137px);margin:21px 0}
+  .node .lead h2{font-size:5.6vw}
+  .lead p{font-size:clamp(17px,1.42vw,26px);max-width:47vw}
+  .lead .actions{margin-top:32px;gap:14px}.lead .btn{min-width:150px;padding-inline:27px;font-size:18px;height:55px}
+  .eyebrow{font-size:17px;gap:10px}.eyebrow svg{width:21px;height:21px}
+  .sound{width:50px;height:50px}
+  .steps{bottom:clamp(48px,7.25svh,94px);gap:8px}
+  .stepnum{font-size:14px}.bars{width:clamp(268px,24vw,485px)}
+  #top{margin-top:-2.7svh}
+  .arrows{display:flex}
+  .track{margin-top:calc(22px - var(--tile)*.13)}
+  .caption{gap:9px}.caption strong{font-size:clamp(16px,1.45vw,30px)}
+  .hong .caption strong{font-size:clamp(20px,1.75vw,34px)}
+  .rank{-webkit-text-stroke:2px #9298a4}
+  .series:not(.single){--tile:calc((100vw - var(--pad)*2 - var(--gap)*4)/5)}
+  .series.short{--tile:clamp(176px,17vw,350px);display:flex;align-items:center;justify-content:space-between;margin:clamp(42px,5.2vw,88px) var(--pad) 0;isolation:isolate}
+  .short .heading{flex:1;align-self:stretch;margin:0;padding-right:20px}
+  .short h2{font-size:clamp(33px,3.4vw,69px);text-wrap:balance;max-width:8em}
+  .short h2:after{content:"";margin-top:26px;display:block;width:56px;height:1px;background:currentColor}
+  .short .track{padding-inline:calc(var(--tile)*.07);scroll-padding:0;margin:calc(var(--tile)*-.13) calc(var(--tile)*-.07);max-width:67vw}
+  .short .arrows{display:none}
+  .single h2,#channels>h2{margin-bottom:25px}
+  .feature{min-height:clamp(350px,31vw,640px);background:var(--ink)}
+  .feature .art{opacity:.65;width:78%}.feature .still{inset:0 0 0 48%;mask-image:linear-gradient(90deg,transparent,#000 34%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%)}
+  .feature:after{background:linear-gradient(90deg,#0c1420de 0%,#0c142085 48%,transparent 73%),linear-gradient(0deg,#090a0e66,transparent 42%)}
+  .feature-copy{max-width:60%;gap:19px;padding:4.2vw}
+  .feature-copy strong{font-size:clamp(29px,2.95vw,57px)}
+  .panels{gap:clamp(10px,1.1vw,24px);overflow:visible}
+  .panel{flex:1;min-width:0;min-height:clamp(457px,36vw,690px);padding:clamp(15px,1.75vw,42px)}
+  .select{font-size:clamp(19px,2vw,46px)}
+  .enhanced .panel:not(.active) .select svg{display:block}
+  .enhanced .panel.active{flex:2.45}
+  .panel.active .select{font-size:clamp(31px,2.8vw,54px)}
+  .panel.active:after{border-color:#ffffff48;background:linear-gradient(transparent 27%,#07090cb8 61%,#07090cfa)}
+  .panel.active img{object-position:50% 42%}
+  .more .actions{flex-wrap:wrap}
+  .more .btn{font-size:15px}
+  .latest{font-size:16px;gap:14px;padding:18px 0}
+  #cinema{display:flex;position:relative;isolation:isolate}
+  .marquee{position:static;isolation:auto;flex:1;padding:4vw}
+  .marquee img{width:68%;object-position:38% 50%}
+  .marquee:after{background:linear-gradient(90deg,transparent 24%,#131211 57%),linear-gradient(0deg,#131211,transparent 64%)}
+  .marquee h2{font-size:clamp(31px,3.48vw,78px);margin-top:18px}
+  .episode-list{width:50%;padding:14px 3%}
+  .episode:first-child{border:0}
+  .episode .still{flex-basis:clamp(55px,4.65vw,88px)}
+  footer{font-size:15px}
+}
+@media(min-width:820px) and (min-height:480px){
+  dialog{width:min(91vw,918px)}
+  dialog[open]{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+  iframe{height:min(88dvh,81vw)}
+  .context{padding:clamp(28px,3.7vw,55px)}
+  .context p{font-size:17px}.context h2{font-size:32px;margin-block:14px 20px}
+  .dest{margin:30px 0}.siblings{padding-top:20px}
+  #player.song{width:min(92vw,1120px);grid-template-columns:1.35fr 1fr}
+}
+@media(max-height:600px) and (orientation:landscape){
+  #hero{height:auto;min-height:456px}.slide{padding-bottom:68px}.lead h2,.film .lead h2{font-size:48px;margin:9px 0}
+  .lead .actions{margin-top:12px}.steps{bottom:12px}.lead p{font-size:15px}.lead h2 br{display:none}
+  dialog[open]{display:grid;grid-template-columns:1fr 1fr;width:96vw}.context{padding:28px 18px 14px}
+  .context h2{font-size:21px}.context p{font-size:14px}iframe{height:88dvh}
+}
+@media(hover:hover) and (pointer:fine){
+  .tile:hover,.tile:focus-within{z-index:2}
+  .tile:hover .card,.tile:focus-visible .card{transform:scale(1.12)}
+  .btn:hover,.circle:enabled:hover,.sound:hover{background:#faf9f6;color:#101116}
+  nav a:hover,.latest:hover,.dest a:hover,.foot a:hover,.episode:hover strong,.siblings button:enabled:hover{color:var(--accent)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .enter{animation:enter .45s ease-out both}
+  .slide:not([hidden]) .lead,.panel.active .more{animation:enter .38s ease-out both}
+  .slide:not([hidden]):not(:first-child) .portrait{animation:appear .5s ease-out both}
+  @keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes appear{from{opacity:0}to{opacity:1}}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
+<noscript><style>.steps,.sound,.select:after,[data-src],.arrows{display:none!important}.panel{overflow:visible}.more .actions{flex-wrap:wrap}</style></noscript>
 </head>
 <body>
-<header><h1>오빗웍스<i>ORBITWORKS</i></h1><p>어느 장면으로 들어갈까요?</p></header>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 3.7Q4 1 6.5 2.5L21 10.7q2 1.3 0 2.6L6.5 21.5Q4 23 4 20.3Z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 4v16M17 4v16" stroke-width="4"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="i-stack" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M7 3h10m-7 7 5 3-5 3z"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 9h5m10 0h5M2 15h5m10 0h5"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.7" cy="6.7" r=".75" fill="currentColor"/></symbol>
+</svg>
+<header>
+<h1><a class="brand" href="#hero" aria-label="오빗웍스 ORBITWORKS">
+<svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="14.5"/><ellipse cx="25" cy="25" rx="26" ry="7.3" transform="rotate(-35 25 25)"/><circle cx="36" cy="14" r="3.2" fill="currentColor" stroke="none"/></svg>
+<span>오빗웍스<i>ORBITWORKS</i></span></a></h1>
+<nav aria-label="바로 가기"><a href="#channels"><svg aria-hidden="true"><use href="#i-grid"/></svg>채널</a>
+<a href="#top">많이 본 편</a><a href="#cinema">영화</a><a href="#goods">살림템</a></nav>
+</header>
 <main>
-<section class="scene node">
-<picture><source media="(min-width:760px)" srcset="img/node-wide.webp?334d6620" width="1600" height="765"><img src="img/node-tall.webp?06faff66" width="860" height="977" alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다"></picture>
-<a class="go" href="https://www.youtube.com/@dangajangbu"><h2>노드 | NODE</h2><p><span>결국<i>,</i></span> <span>콘센트 하나.</span></p></a>
-<a class="reel" href="https://www.youtube.com/shorts/ChTH91asjG0"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>세상에서 제일 싼 택시</span></a>
-<details class="more"><summary>인스타 릴스 6편</summary><div><h3>숫자로 읽는 에너지</h3><a href="https://www.instagram.com/reel/DhZC8xdIl_R/">미국 최대 전력망에 생긴 16,313MW 빈틈</a><a href="https://www.instagram.com/reel/DhZC5zuPLOF/">23도를 20도로 낮추면 한 달 2만 원?</a><a href="https://www.instagram.com/reel/DhZCtpWNeze/">아마존이 원전을 20년 치 계약했다</a><h3>콘센트 이야기</h3><a href="https://www.instagram.com/reel/DhYsBRPMf8i/">세상에서 제일 싼 택시</a><a href="https://www.instagram.com/reel/DhZDHwwzwfm/">한 칸에 한 벌</a><a href="https://www.instagram.com/reel/DhZDCLHsk7O/">남는 햇빛, 아까워서</a></div></details>
+<section id="hero" aria-label="추천 장면" aria-roledescription="슬라이드">
+<section class="slide film" data-clip="m/hero-film.mp4?a50fff57">
+<picture><source media="(min-width:900px)" srcset="img/orbit-wide.webp?85096405"><img class="art" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></picture><div class="portrait"><img alt="" fetchpriority="high" src="m/hero-film.webp?f28589b8"></div>
+<div class="lead"><div class="eyebrow"><svg aria-hidden="true"><use href="#i-film"/></svg>오빗웍스 · 영화</div>
+<h2 class="display">내일은 <br>몇 시예요?</h2><p>아빠가 돌아올 날을 세며, 딸은 종이 매표소를 연다.</p>
+<div class="actions"><a class="btn play" href="https://www.youtube.com/watch?v=wJKkBCiWaMU" data-id="wJKkBCiWaMU"><svg aria-hidden="true"><use href="#i-play"/></svg>재생</a>
+<a class="btn browse" href="#channel-orbit"><svg aria-hidden="true"><use href="#i-grid"/></svg>채널 보기</a>
+<a class="circle sound" href="https://www.youtube.com/watch?v=wJKkBCiWaMU" data-id="wJKkBCiWaMU" aria-label="소리 켜고 재생"><svg aria-hidden="true"><use href="#i-sound"/></svg></a></div></div></section>
+<section class="slide orbit" data-clip="m/hero-orbit.mp4?ccc6362c" hidden>
+<img class="art" alt="" data-wide="img/orbit-wide.webp?85096405"><div class="portrait"><img alt="" data-cover="m/hero-orbit.webp?ef71b60f"></div>
+<div class="lead"><div class="eyebrow"><svg aria-hidden="true"><use href="#i-stack"/></svg>오빗웍스</div>
+<h2 class="display">돌아버리겠네</h2><p>딸의 전화를 받을 수 있는 곳은 현장에 딱 한 군데.</p>
+<div class="actions"><a class="btn play" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY"><svg aria-hidden="true"><use href="#i-play"/></svg>재생</a>
+<a class="btn browse" href="#channel-orbit"><svg aria-hidden="true"><use href="#i-grid"/></svg>채널 보기</a>
+<a class="circle sound" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY" aria-label="소리 켜고 재생"><svg aria-hidden="true"><use href="#i-sound"/></svg></a></div></div></section>
+<section class="slide hong" data-clip="m/hero-hong.mp4?ea87fbdf" hidden>
+<img class="art" alt="" data-wide="img/hong-wide.webp?3dbb7118"><div class="portrait"><img alt="" data-cover="m/hero-hong.webp?e09a3384"></div>
+<div class="lead"><div class="eyebrow"><svg aria-hidden="true"><use href="#i-stack"/></svg>홍타로</div>
+<h2 class="display">빈 의자</h2><p>“하나만 물어보면 되죠.”</p>
+<div class="actions"><a class="btn play" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM"><svg aria-hidden="true"><use href="#i-play"/></svg>재생</a>
+<a class="btn browse" href="#channel-hong"><svg aria-hidden="true"><use href="#i-grid"/></svg>채널 보기</a>
+<a class="circle sound" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="소리 켜고 재생"><svg aria-hidden="true"><use href="#i-sound"/></svg></a></div></div></section>
+<section class="slide dots" data-clip="m/hero-dots.mp4?43b37107" hidden>
+<img class="art" alt="" data-wide="img/dots-wide.webp?232daa6e"><div class="portrait"><img alt="" data-cover="m/hero-dots.webp?400f3b53"></div>
+<div class="lead"><div class="eyebrow"><svg aria-hidden="true"><use href="#i-stack"/></svg>도트백과</div>
+<h2 class="display">왕자의 관</h2><p>3,200년 숨바꼭질. 땅속에서 석관 셋이 나왔다.</p>
+<div class="actions"><a class="btn play" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc"><svg aria-hidden="true"><use href="#i-play"/></svg>재생</a>
+<a class="btn browse" href="#channel-dots"><svg aria-hidden="true"><use href="#i-grid"/></svg>채널 보기</a>
+<a class="circle sound" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="소리 켜고 재생"><svg aria-hidden="true"><use href="#i-sound"/></svg></a></div></div></section>
+<section class="slide node" data-clip="m/hero-node.mp4?3947a913" hidden>
+<img class="art" alt="" data-wide="img/node-wide.webp?d0c4827d"><div class="portrait"><img alt="" data-cover="m/hero-node.webp?d887f077"></div>
+<div class="lead"><div class="eyebrow"><svg aria-hidden="true"><use href="#i-stack"/></svg>노드</div>
+<h2 class="display">콘센트 이야기</h2><p>할머니가 한낮의 햇빛을 장독에 한 국자씩 담아 둔다.</p>
+<div class="actions"><a class="btn play" href="https://www.youtube.com/shorts/xcRsqb3AAo4" data-id="xcRsqb3AAo4"><svg aria-hidden="true"><use href="#i-play"/></svg>재생</a>
+<a class="btn browse" href="#channel-node"><svg aria-hidden="true"><use href="#i-grid"/></svg>채널 보기</a>
+<a class="circle sound" href="https://www.youtube.com/shorts/xcRsqb3AAo4" data-id="xcRsqb3AAo4" aria-label="소리 켜고 재생"><svg aria-hidden="true"><use href="#i-sound"/></svg></a></div></div></section>
+<div class="steps">
+<div class="bars"><button aria-label="내일은 몇 시예요? 장면" aria-pressed="true"><i></i></button><button aria-label="돌아버리겠네 장면" aria-pressed="false"><i></i></button><button aria-label="빈 의자 장면" aria-pressed="false"><i></i></button><button aria-label="왕자의 관 장면" aria-pressed="false"><i></i></button><button aria-label="콘센트 이야기 장면" aria-pressed="false"><i></i></button></div>
+<div class="stepnum" aria-hidden="true"><b>01</b><span>/</span>05</div>
+<button id="pause" aria-label="미리보기 일시 정지"><svg aria-hidden="true" class="halt"><use href="#i-pause"/></svg><svg aria-hidden="true" class="resume"><use href="#i-play"/></svg></button>
+</div>
 </section>
-<section class="scene dots">
-<picture><source media="(min-width:760px)" srcset="img/dots-wide.webp?7fef2b99" width="1600" height="822"><img src="img/dots-tall.webp?91452e55" width="860" height="589" alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" loading="lazy"></picture>
-<a class="go" href="https://www.youtube.com/@dotlabkr"><h2>도트백과</h2><p><span>한 칸 남았는데.</span></p></a>
-<a class="reel" href="https://www.youtube.com/shorts/KXxFttrB_Rk"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>1,500만 년 넘게 못 연 남극 얼음 밑 호수</span></a>
-<details class="more"><summary>인스타 릴스 5편</summary><div><h3>도트백과</h3><a href="https://www.instagram.com/reel/DhZEuKRNNeg/">초강력 풀 만들다 망한 날</a><a href="https://www.instagram.com/reel/DhZEAgjKM6w/">1,500만 년 넘게 못 연 남극 얼음 밑 호수</a><a href="https://www.instagram.com/reel/DhZDcR3zDnB/">집 열쇠만 한 신종, 88년 만에 나왔다</a><a href="https://www.instagram.com/reel/DhZDWdwgmN2/">3,200년 숨바꼭질, 왕자의 관</a><a href="https://www.instagram.com/reel/DhZDNyGBuoZ/">주머니 속 초콜릿이 녹아버린 날</a></div></details>
+<section class="shelf " id="top" data-row>
+<div class="heading"><h2 class="">많이 본 편 <span class="top-ten">TOP 10</span></h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+<button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+<div class="track" tabindex="0" role="group" aria-label="많이 본 편"><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="1위 도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
+<b class="rank" aria-hidden="true">1</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="2위 빈 의자 1편, 따라오는 것">
+<b class="rank" aria-hidden="true">2</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="caption"><small>빈 의자</small><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/JO9MeyJtFb0" data-id="JO9MeyJtFb0" aria-label="3위 숫자로 읽는 에너지 23도를 20도로 낮추면 한 달 2만 원?">
+<b class="rank" aria-hidden="true">3</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/JO9MeyJtFb0.webp?10d98d62"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/JO9MeyJtFb0.webp?10d98d62"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">23도를 20도로 낮추면 한 달 2만 원?</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="4위 도트백과 3,200년 숨바꼭질, 왕자의 관">
+<b class="rank" aria-hidden="true">4</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="5위 도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
+<b class="rank" aria-hidden="true">5</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/EMA2i4qEuJI" data-id="EMA2i4qEuJI" aria-label="6위 콘센트 이야기 한 칸에 한 벌">
+<b class="rank" aria-hidden="true">6</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/EMA2i4qEuJI.webp?fb54a060"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/EMA2i4qEuJI.webp?fb54a060"></noscript></span><span class="caption"><small>콘센트 이야기</small><strong class="display">한 칸에 한 벌</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ZqlF_U3efOE" data-id="ZqlF_U3efOE" aria-label="7위 숫자로 읽는 에너지 미국 최대 전력망에 생긴 16,313MW 빈틈">
+<b class="rank" aria-hidden="true">7</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/ZqlF_U3efOE.webp?71f5920a"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ZqlF_U3efOE.webp?71f5920a"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">미국 최대 전력망에 생긴 16,313MW 빈틈</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="8위 도트백과 초강력 풀 만들다 망한 날">
+<b class="rank" aria-hidden="true">8</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="caption"><small>도트백과</small><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/M27EtIjIsks" data-id="M27EtIjIsks" aria-label="9위 숫자로 읽는 에너지 원전 20년 계약과 우리 집 전기요">
+<b class="rank" aria-hidden="true">9</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/M27EtIjIsks.webp?b5374403"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/M27EtIjIsks.webp?b5374403"></noscript></span><span class="caption"><small>숫자로 읽는 에너지</small><strong class="display">원전 20년 계약과 우리 집 전기요</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/xcRsqb3AAo4" data-id="xcRsqb3AAo4" aria-label="10위 콘센트 이야기 남는 햇빛, 아까워서">
+<b class="rank" aria-hidden="true">10</b><span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/xcRsqb3AAo4.webp?a9cb293e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/xcRsqb3AAo4.webp?a9cb293e"></noscript></span><span class="caption"><small>콘센트 이야기</small><strong class="display">남는 햇빛, 아까워서</strong></span></span></a></div></section>
+<section class="shelf " id="new" data-row>
+<div class="heading"><h2 class="">새로 올라온 편 <small class="source">릴스 기준</small></h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+<button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+<div class="track" tabindex="0" role="group" aria-label="새로 올라온 편"><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="도트백과 초강력 풀 만들다 망한 날">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="new" data-until="1798331547">새 편</span><span class="caption"><small>도트백과</small><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="new" data-until="1798331221">새 편</span><span class="caption"><small>도트백과</small><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile orbit" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY" aria-label="돌아버리겠네 멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/HBDi7U_CqlY.webp?9c2b8d75"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/HBDi7U_CqlY.webp?9c2b8d75"></noscript></span><span class="new" data-until="1798331174">새 편</span><span class="caption"><small>돌아버리겠네</small><strong class="display">멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8" aria-label="빈 의자 3편, 10초 뒤">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/Jq3Cn8bv9W8.webp?5e73fc39"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/Jq3Cn8bv9W8.webp?5e73fc39"></noscript></span><span class="new" data-until="1798331119">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">3편, 10초 뒤</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/gZPTEEwBceE" data-id="gZPTEEwBceE" aria-label="빈 의자 2편, 여기, 아까 지나왔는데">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gZPTEEwBceE.webp?17cd72ed"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gZPTEEwBceE.webp?17cd72ed"></noscript></span><span class="new" data-until="1798331050">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">2편, 여기, 아까 지나왔는데</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="빈 의자 1편, 따라오는 것">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="new" data-until="1798330983">새 편</span><span class="caption"><small>빈 의자</small><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="new" data-until="1798330912">새 편</span><span class="caption"><small>도트백과</small><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="도트백과 3,200년 숨바꼭질, 왕자의 관">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="new" data-until="1798330853">새 편</span><span class="caption"><small>도트백과</small><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a></div></section>
+<section id="channels" aria-label="채널">
+<h2>채널</h2>
+<div class="panels" tabindex="0" role="group" aria-label="채널 목록"><article class="panel node" id="channel-node">
+<img class="" alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다" decoding="async" data-src="img/node-tall.webp?8dee8cd7"><noscript><img class="" alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다" decoding="async" loading="lazy" src="img/node-tall.webp?8dee8cd7"></noscript>
+<button class="select" aria-expanded="true" aria-controls="more-node"><span class="display">노드 | NODE</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+<div class="more" id="more-node"><p>결국, 콘센트 하나. <small>6편</small></p>
+<a class="latest" href="https://www.youtube.com/shorts/ChTH91asjG0" data-id="ChTH91asjG0"><small>최근 편</small> 세상에서 제일 싼 택시<svg aria-hidden="true"><use href="#i-play"/></svg></a>
+<div class="actions"><a class="btn subscribe" href="https://www.youtube.com/@dangajangbu?sub_confirmation=1">구독하기</a>
+<a class="btn visit" href="https://www.youtube.com/@dangajangbu">채널 열기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article><article class="panel dots" id="channel-dots">
+<img class="" alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" decoding="async" data-src="img/dots-tall.webp?181a0dab"><noscript><img class="" alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" decoding="async" loading="lazy" src="img/dots-tall.webp?181a0dab"></noscript>
+<button class="select" aria-expanded="true" aria-controls="more-dots"><span class="display">도트백과</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+<div class="more" id="more-dots"><p>한 칸 남았는데. <small>5편</small></p>
+<a class="latest" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk"><small>최근 편</small> 1,500만 년 넘게 못 연 남극 얼음 밑 호수<svg aria-hidden="true"><use href="#i-play"/></svg></a>
+<div class="actions"><a class="btn subscribe" href="https://www.youtube.com/@dotlabkr?sub_confirmation=1">구독하기</a>
+<a class="btn visit" href="https://www.youtube.com/@dotlabkr">채널 열기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article><article class="panel orbit" id="channel-orbit">
+<img class="" alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" decoding="async" data-src="img/orbit-tall.webp?f5cf8832"><noscript><img class="" alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" decoding="async" loading="lazy" src="img/orbit-tall.webp?f5cf8832"></noscript>
+<button class="select" aria-expanded="true" aria-controls="more-orbit"><span class="display">오빗웍스</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+<div class="more" id="more-orbit"><p>7만 년째, 집에 가는 중 <small>5편</small></p>
+<a class="latest" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY"><small>최근 편</small> 멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다<svg aria-hidden="true"><use href="#i-play"/></svg></a>
+<div class="actions"><a class="btn subscribe" href="https://www.youtube.com/@cworbitworks?sub_confirmation=1">구독하기</a>
+<a class="btn visit" href="https://www.youtube.com/@cworbitworks">채널 열기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article><article class="panel hong" id="channel-hong">
+<img class="" alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" decoding="async" data-src="img/hong-tall.webp?e1f986ff"><noscript><img class="" alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" decoding="async" loading="lazy" src="img/hong-tall.webp?e1f986ff"></noscript>
+<button class="select" aria-expanded="true" aria-controls="more-hong"><span class="display">홍타로</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+<div class="more" id="more-hong"><p>부재중 전화 1통 <small>3편</small></p>
+<a class="latest" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8"><small>최근 편</small> 3편, 10초 뒤<svg aria-hidden="true"><use href="#i-play"/></svg></a>
+<div class="actions"><a class="btn subscribe" href="https://www.youtube.com/@hongtarot2?sub_confirmation=1">구독하기</a>
+<a class="btn visit" href="https://www.youtube.com/@hongtarot2">채널 열기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article></div>
 </section>
-<section class="scene orbit">
-<picture><source media="(min-width:760px)" srcset="img/orbit-wide.webp?9c028004" width="1600" height="765"><img src="img/orbit-tall.webp?9a9e93eb" width="860" height="968" alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" loading="lazy"></picture>
-<a class="go" href="https://www.youtube.com/@cworbitworks"><h2>오빗웍스</h2><p><span>7만 년째<i>,</i></span> <span>집에 가는 중</span></p></a>
-<a class="reel" href="https://www.youtube.com/shorts/HBDi7U_CqlY"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다<small>돌아버리겠네 1화</small></span></a>
-<details class="more"><summary>인스타 릴스 1편</summary><div><h3>돌아버리겠네</h3><a href="https://www.instagram.com/reel/DhZD62ZJuCD/">멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</a></div></details>
+<section class="shelf series hong short" id="series-0" data-row>
+<div class="heading"><h2 class="display">빈 의자</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+<button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+<div class="track" tabindex="0" role="group" aria-label="빈 의자"><a class="tile hong" href="https://www.youtube.com/shorts/nHvKJlulUVM" data-id="nHvKJlulUVM" aria-label="빈 의자 1편, 따라오는 것">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/nHvKJlulUVM.webp?c3471fd8"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/nHvKJlulUVM.webp?c3471fd8"></noscript></span><span class="caption"><strong class="display">1편, 따라오는 것</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/gZPTEEwBceE" data-id="gZPTEEwBceE" aria-label="빈 의자 2편, 여기, 아까 지나왔는데">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gZPTEEwBceE.webp?17cd72ed"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gZPTEEwBceE.webp?17cd72ed"></noscript></span><span class="caption"><strong class="display">2편, 여기, 아까 지나왔는데</strong></span></span></a><a class="tile hong" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8" data-id="Jq3Cn8bv9W8" aria-label="빈 의자 3편, 10초 뒤">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/Jq3Cn8bv9W8.webp?5e73fc39"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/Jq3Cn8bv9W8.webp?5e73fc39"></noscript></span><span class="caption"><strong class="display">3편, 10초 뒤</strong></span></span></a></div></section><section class="shelf series orbit single" id="series-1" data-row>
+<h2 class="display">돌아버리겠네 <small>사람들이 모르는 멕시코</small></h2>
+<a class="feature" href="https://www.youtube.com/shorts/HBDi7U_CqlY" data-id="HBDi7U_CqlY"><img class="art" alt="" decoding="async" data-src="img/orbit-wide.webp?85096405"><noscript><img class="art" alt="" decoding="async" loading="lazy" src="img/orbit-wide.webp?85096405"></noscript><span class="still "><img class="" alt="" decoding="async" data-src="m/HBDi7U_CqlY.webp?9c2b8d75"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/HBDi7U_CqlY.webp?9c2b8d75"></noscript></span>
+<span class="feature-copy"><strong class="display">멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</strong>
+<span>이 현장에서 전화가 터지는 곳은 딱 한 군데다.</span><b class="btn play"><svg aria-hidden="true"><use href="#i-play"/></svg>재생</b></span></a></section><section class="shelf series dots" id="series-2" data-row>
+<div class="heading"><h2 class="display">도트백과</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+<button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+<div class="track" tabindex="0" role="group" aria-label="도트백과"><a class="tile dots" href="https://www.youtube.com/shorts/DY8mpTwPRuA" data-id="DY8mpTwPRuA" aria-label="도트백과 주머니 속 초콜릿이 녹아버린 날">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/DY8mpTwPRuA.webp?abb5058e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/DY8mpTwPRuA.webp?abb5058e"></noscript></span><span class="caption"><strong class="display">주머니 속 초콜릿이 녹아버린 날</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/gWeCKzy5-Cc" data-id="gWeCKzy5-Cc" aria-label="도트백과 3,200년 숨바꼭질, 왕자의 관">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/gWeCKzy5-Cc.webp?27251b4e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/gWeCKzy5-Cc.webp?27251b4e"></noscript></span><span class="caption"><strong class="display">3,200년 숨바꼭질, 왕자의 관</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/a3Thlb2CBK0" data-id="a3Thlb2CBK0" aria-label="도트백과 집 열쇠만 한 신종, 88년 만에 나왔다">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/a3Thlb2CBK0.webp?fe795c1c"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/a3Thlb2CBK0.webp?fe795c1c"></noscript></span><span class="caption"><strong class="display">집 열쇠만 한 신종, 88년 만에 나왔다</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/KXxFttrB_Rk" data-id="KXxFttrB_Rk" aria-label="도트백과 1,500만 년 넘게 못 연 남극 얼음 밑 호수">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/KXxFttrB_Rk.webp?b5b51fbb"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/KXxFttrB_Rk.webp?b5b51fbb"></noscript></span><span class="caption"><strong class="display">1,500만 년 넘게 못 연 남극 얼음 밑 호수</strong></span></span></a><a class="tile dots" href="https://www.youtube.com/shorts/OqvvrrxzKhA" data-id="OqvvrrxzKhA" aria-label="도트백과 초강력 풀 만들다 망한 날">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/OqvvrrxzKhA.webp?20f72406"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/OqvvrrxzKhA.webp?20f72406"></noscript></span><span class="caption"><strong class="display">초강력 풀 만들다 망한 날</strong></span></span></a></div></section><section class="shelf series node short" id="series-3" data-row>
+<div class="heading"><h2 class="display">콘센트 이야기</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+<button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+<div class="track" tabindex="0" role="group" aria-label="콘센트 이야기"><a class="tile node" href="https://www.youtube.com/shorts/xcRsqb3AAo4" data-id="xcRsqb3AAo4" aria-label="콘센트 이야기 남는 햇빛, 아까워서">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/xcRsqb3AAo4.webp?a9cb293e"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/xcRsqb3AAo4.webp?a9cb293e"></noscript></span><span class="caption"><strong class="display">남는 햇빛, 아까워서</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/EMA2i4qEuJI" data-id="EMA2i4qEuJI" aria-label="콘센트 이야기 한 칸에 한 벌">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/EMA2i4qEuJI.webp?fb54a060"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/EMA2i4qEuJI.webp?fb54a060"></noscript></span><span class="caption"><strong class="display">한 칸에 한 벌</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ChTH91asjG0" data-id="ChTH91asjG0" aria-label="콘센트 이야기 세상에서 제일 싼 택시">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/ChTH91asjG0.webp?f3b4a1af"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ChTH91asjG0.webp?f3b4a1af"></noscript></span><span class="caption"><strong class="display">세상에서 제일 싼 택시</strong></span></span></a></div></section><section class="shelf series node short" id="series-4" data-row>
+<div class="heading"><h2 class="display">숫자로 읽는 에너지</h2><div class="arrows" hidden><button class="circle" aria-label="왼쪽으로"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+<button class="circle" aria-label="오른쪽으로"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div>
+<div class="track" tabindex="0" role="group" aria-label="숫자로 읽는 에너지"><a class="tile node" href="https://www.youtube.com/shorts/M27EtIjIsks" data-id="M27EtIjIsks" aria-label="숫자로 읽는 에너지 원전 20년 계약과 우리 집 전기요">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/M27EtIjIsks.webp?b5374403"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/M27EtIjIsks.webp?b5374403"></noscript></span><span class="caption"><strong class="display">원전 20년 계약과 우리 집 전기요</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/JO9MeyJtFb0" data-id="JO9MeyJtFb0" aria-label="숫자로 읽는 에너지 23도를 20도로 낮추면 한 달 2만 원?">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/JO9MeyJtFb0.webp?10d98d62"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/JO9MeyJtFb0.webp?10d98d62"></noscript></span><span class="caption"><strong class="display">23도를 20도로 낮추면 한 달 2만 원?</strong></span></span></a><a class="tile node" href="https://www.youtube.com/shorts/ZqlF_U3efOE" data-id="ZqlF_U3efOE" aria-label="숫자로 읽는 에너지 미국 최대 전력망에 생긴 16,313MW 빈틈">
+<span class="card"><span class="still "><img class="" alt="" decoding="async" data-src="m/ZqlF_U3efOE.webp?71f5920a"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ZqlF_U3efOE.webp?71f5920a"></noscript></span><span class="caption"><strong class="display">미국 최대 전력망에 생긴 16,313MW 빈틈</strong></span></span></a></div></section>
+<section id="cinema" class="film" data-row>
+<div class="marquee"><img class="" alt="" decoding="async" data-src="m/cinema.webp?542543dc"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/cinema.webp?542543dc"></noscript><div class="eyebrow"><svg aria-hidden="true"><use href="#i-film"/></svg>영화와 주제가</div>
+<h2 class="display">내일은 몇 시예요?</h2></div>
+<div class="episode-list"><a class="episode" href="https://www.youtube.com/watch?v=wJKkBCiWaMU" data-id="wJKkBCiWaMU"><span class="still "><img class="" alt="" decoding="async" data-src="m/wJKkBCiWaMU.webp?a6b12d26"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/wJKkBCiWaMU.webp?a6b12d26"></noscript></span><span class="synopsis">
+<small>1화 <time>8:01</time></small><strong>돌아오는 표</strong>
+<span>아빠가 맡긴 표 한 장. 딸은 거실에 종이 매표소를 연다.</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a><a class="episode" href="https://www.youtube.com/watch?v=99V_jQjYyXo" data-id="99V_jQjYyXo"><span class="still "><img class="" alt="" decoding="async" data-src="m/99V_jQjYyXo.webp?98316900"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/99V_jQjYyXo.webp?98316900"></noscript></span><span class="synopsis">
+<small>2화 <time>10:45</time></small><strong>열 밤만 더</strong>
+<span>매일 같은 시각에 걸려 오는 전화에 딸이 묻는다. “이거 녹음이야?”</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a><a class="episode" href="https://www.youtube.com/watch?v=ScIDy1hvM9U" data-id="ScIDy1hvM9U"><span class="still "><img class="" alt="" decoding="async" data-src="m/ScIDy1hvM9U.webp?42577f9f"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/ScIDy1hvM9U.webp?42577f9f"></noscript></span><span class="synopsis">
+<small>1화 주제가 <time>3:46</time></small><strong>표 뒷면</strong>
+<span>열다섯 시간 떨어진 아빠와 딸이 주고받는 종이 표 한 장.</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a><a class="episode" href="https://www.youtube.com/watch?v=w1KsxmOm4gY" data-id="w1KsxmOm4gY"><span class="still "><img class="" alt="" decoding="async" data-src="m/w1KsxmOm4gY.webp?277c946b"><noscript><img class="" alt="" decoding="async" loading="lazy" src="m/w1KsxmOm4gY.webp?277c946b"></noscript></span><span class="synopsis">
+<small>2화 주제가 <time>3:22</time></small><strong>열 밤만 더</strong>
+<span>열 밤만 더 기다려 달라고 말한 날, 차 안에 혼자 남은 아빠의 노래.</span></span><svg aria-hidden="true"><use href="#i-play"/></svg></a></div>
 </section>
-<section class="scene hong">
-<picture><source media="(min-width:760px)" srcset="img/hong-wide.webp?6ac93de2" width="1600" height="765"><img src="img/hong-tall.webp?db271c14" width="860" height="1209" alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" loading="lazy"></picture>
-<a class="go" href="https://www.youtube.com/@hongtarot2"><h2>홍타로</h2><p><span>부재중 전화 1통</span></p></a>
-<a class="reel" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>10초 뒤<small>〈빈 의자〉</small></span></a>
-<details class="more"><summary>인스타 릴스 3편</summary><div><h3>빈 의자</h3><a href="https://www.instagram.com/reel/DhZD1z2tOZ_/">3편, 10초 뒤</a><a href="https://www.instagram.com/reel/DhZDrraT9PI/">2편, 여기, 아까 지나왔는데</a><a href="https://www.instagram.com/reel/DhZDkTWhOd6/">1편, 따라오는 것</a></div></details>
-</section>
-<a class="goods" href="https://leecw0105-sudo.github.io/danga-notes/links/">
-<svg viewBox="0 0 366 130" fill="none" stroke="#26211a" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M-5 44C70 20 96 104 150 86"/><rect x="150" y="62" width="186" height="42" rx="9" fill="#fff"/><g fill="#26211a" stroke="none"><circle cx="206" cy="83" r="3.4"/><circle cx="217" cy="83" r="3.4"/><circle cx="246" cy="83" r="3.4"/><circle cx="257" cy="83" r="3.4"/><circle cx="286" cy="83" r="3.4"/><circle cx="297" cy="83" r="3.4"/></g><rect x="166" y="74" width="20" height="18" rx="4" fill="#9fdc00" stroke-width="3.5"/></svg>
-<b>살림템 모음</b><small>제휴 링크가 있는 페이지예요. 구매하시면 일정액의 수수료를 받습니다.</small></a>
 </main>
-<footer>@node.energy</footer>
+<footer>
+<a id="goods" href="https://leecw0105-sudo.github.io/danga-notes/links/" aria-label="살림템 모음. 제휴 링크가 있는 페이지예요. 구매하시면 일정액의 수수료를 받습니다."><b>살림템 모음</b><small>제휴 링크</small><span>제휴 링크가 있는 페이지예요. 구매하시면 일정액의 수수료를 받습니다.</span><svg aria-hidden="true"><use href="#i-out"/></svg></a>
+<div class="foot"><a href="https://www.instagram.com/node.energy/"><svg aria-hidden="true"><use href="#i-insta"/></svg>@node.energy</a><span>오빗웍스 ORBITWORKS</span></div>
+</footer>
+<div id="library" hidden><article id="info-M27EtIjIsks" data-channel="node" data-ig="DhZCtpWNeze" data-video="m/M27EtIjIsks.mp4?6224dffd"><small>숫자로 읽는 에너지</small><h3>원전 20년 계약과 우리 집 전기요</h3><p>원전 계약 소식에서 시작해 우리 집 전기요 두 장의 소비전력을 비교한다.</p></article><article id="info-JO9MeyJtFb0" data-channel="node" data-ig="DhZC5zuPLOF" data-video="m/JO9MeyJtFb0.mp4?fa28baf1"><small>숫자로 읽는 에너지</small><h3>23도를 20도로 낮추면 한 달 2만 원?</h3><p>난방 온도를 3도 낮추면 가스요금은 얼마나 달라질까?</p></article><article id="info-ZqlF_U3efOE" data-channel="node" data-ig="DhZC8xdIl_R" data-video="m/ZqlF_U3efOE.mp4?6d73ebb7"><small>숫자로 읽는 에너지</small><h3>미국 최대 전력망에 생긴 16,313MW 빈틈</h3><p>전기가 모자란 걸까, 미리 계약해 둔 용량이 모자란 걸까?</p></article><article id="info-xcRsqb3AAo4" data-channel="node" data-ig="DhZDCLHsk7O" data-video="m/xcRsqb3AAo4.mp4?0dd5fb84"><small>콘센트 이야기</small><h3>남는 햇빛, 아까워서</h3><p>할머니가 한낮의 햇빛을 장독에 한 국자씩 담아 둔다.</p></article><article id="info-EMA2i4qEuJI" data-channel="node" data-ig="DhZDHwwzwfm" data-video="m/EMA2i4qEuJI.mp4?83d93933"><small>콘센트 이야기</small><h3>한 칸에 한 벌</h3><p>난방을 한 칸 내릴 때마다 스웨터를 한 벌씩 껴입던 아빠가 문틀에 꼈다.</p></article><article id="info-ChTH91asjG0" data-channel="node" data-ig="DhYsBRPMf8i" data-video="m/ChTH91asjG0.mp4?22deb5c7"><small>콘센트 이야기</small><h3>세상에서 제일 싼 택시</h3><p>길 건너까지 가자고 했는데, 택시는 자꾸 같은 분수를 돈다.</p></article><article id="info-DY8mpTwPRuA" data-channel="dots" data-ig="DhZDNyGBuoZ" data-video="m/DY8mpTwPRuA.mp4?23425fcf"><small>도트백과</small><h3>주머니 속 초콜릿이 녹아버린 날</h3><p>초콜릿이 녹은 자리에 팝콘과 날달걀을 올려 봤다.</p></article><article id="info-gWeCKzy5-Cc" data-channel="dots" data-ig="DhZDWdwgmN2" data-video="m/gWeCKzy5-Cc.mp4?3476c544"><small>도트백과</small><h3>3,200년 숨바꼭질, 왕자의 관</h3><p>이집트 사카라의 수직 굴 아래에서 화강암 석관 셋이 발견됐다.</p></article><article id="info-a3Thlb2CBK0" data-channel="dots" data-ig="DhZDcR3zDnB" data-video="m/a3Thlb2CBK0.mp4?72689a53"><small>도트백과</small><h3>집 열쇠만 한 신종, 88년 만에 나왔다</h3><p>콜로라도 산속에서 발견된 작은 땃쥐가 신종으로 밝혀졌다.</p></article><article id="info-KXxFttrB_Rk" data-channel="dots" data-ig="DhZEAgjKM6w" data-video="m/KXxFttrB_Rk.mp4?bee3ab61"><small>도트백과</small><h3>1,500만 년 넘게 못 연 남극 얼음 밑 호수</h3><p>남극 얼음 밑 호수에 닿자마자 물이 솟구쳐 얼어붙었다.</p></article><article id="info-OqvvrrxzKhA" data-channel="dots" data-ig="DhZEuKRNNeg" data-video="m/OqvvrrxzKhA.mp4?df46daf9"><small>도트백과</small><h3>초강력 풀 만들다 망한 날</h3><p>단단히 붙이려던 풀이 가볍게 떼어도 자국 하나 남기지 않았다.</p></article><article id="info-nHvKJlulUVM" data-channel="hong" data-ig="DhZDkTWhOd6" data-video="m/nHvKJlulUVM.mp4?205aa0d2"><small>빈 의자</small><h3>1편, 따라오는 것</h3><p>“하나만 물어보면 되죠.”</p></article><article id="info-gZPTEEwBceE" data-channel="hong" data-ig="DhZDrraT9PI" data-video="m/gZPTEEwBceE.mp4?412bea8a"><small>빈 의자</small><h3>2편, 여기, 아까 지나왔는데</h3><p>“여기, 아까 지나왔는데.”</p></article><article id="info-Jq3Cn8bv9W8" data-channel="hong" data-ig="DhZD1z2tOZ_" data-video="m/Jq3Cn8bv9W8.mp4?f0a2d818"><small>빈 의자</small><h3>3편, 10초 뒤</h3><p>“10초 뒤”라는 말이 들리면, 거기서부터 세어 보세요.</p></article><article id="info-HBDi7U_CqlY" data-channel="orbit" data-ig="DhZD62ZJuCD" data-video="m/HBDi7U_CqlY.mp4?b6fd3702"><small>돌아버리겠네</small><h3>멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</h3><p>이 현장에서 전화가 터지는 곳은 딱 한 군데다.</p></article><article id="info-wJKkBCiWaMU" data-channel="film" data-ig="" data-video="m/wJKkBCiWaMU.mp4?5c67512b"><small>내일은 몇 시예요? · 영화</small><h3>1화 돌아오는 표</h3><p>아빠가 맡긴 표 한 장. 딸은 거실에 종이 매표소를 연다.</p></article><article id="info-99V_jQjYyXo" data-channel="film" data-ig="" data-video="m/99V_jQjYyXo.mp4?b26ca03c"><small>내일은 몇 시예요? · 영화</small><h3>2화 열 밤만 더</h3><p>매일 같은 시각에 걸려 오는 전화에 딸이 묻는다. “이거 녹음이야?”</p></article><article id="info-ScIDy1hvM9U" data-channel="film" data-ig="" data-video="m/ScIDy1hvM9U.mp4?b07a232f"><small>내일은 몇 시예요? · 노래</small><h3>표 뒷면</h3><p>열다섯 시간 떨어진 아빠와 딸이 주고받는 종이 표 한 장.</p></article><article id="info-w1KsxmOm4gY" data-channel="film" data-ig="" data-video="m/w1KsxmOm4gY.mp4?1545ab00"><small>내일은 몇 시예요? · 노래</small><h3>열 밤만 더</h3><p>열 밤만 더 기다려 달라고 말한 날, 차 안에 혼자 남은 아빠의 노래.</p></article></div>
+<dialog id="player" aria-labelledby="watch-title" aria-describedby="watch-line">
+<button id="dismiss" class="circle" aria-label="재생창 닫기" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+<div id="screen"></div>
+<div class="context">
+<small id="watch-category"></small><h2 id="watch-title" class="display"></h2><p id="watch-line"></p>
+<div class="dest"><a id="yt" target="_blank" rel="noopener">유튜브에서 보기<svg aria-hidden="true"><use href="#i-out"/></svg></a>
+<a id="ig" target="_blank" rel="noopener">릴스로 보기<svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
+<div class="siblings"><button id="prev"><svg aria-hidden="true"><use href="#i-left"/></svg>앞 편</button>
+<button id="next">다음 편<svg aria-hidden="true"><use href="#i-right"/></svg></button></div>
+</div>
+</dialog>
+<script>
+(() => {
+'use strict';
+const $ = (s, el=document) => el.querySelector(s);
+const all = (s, el=document) => Array.from(el.querySelectorAll(s));
+const hero = $('#hero'), slides = all('.slide'), bars = all('.bars button'), pause = $('#pause');
+const player = $('#player'), screen = $('#screen'), close = $('#dismiss');
+const wide = matchMedia('(min-width:900px)');
+const mouse = matchMedia('(hover:hover) and (pointer:fine)');
+const reduce = matchMedia('(prefers-reduced-motion:reduce)');
+const save = () => Boolean(navigator.connection && navigator.connection.saveData);
+const gentle = () => reduce.matches || save();
+const unavailable = () => document.hidden || player.open;
+const behavior = () => gentle() ? 'auto' : 'smooth';
+const info = id => document.getElementById('info-' + id);
+const panels = all('.panel'), strips = all('.track');
+const library = all('[data-row]');
+let selected = panels[0], active = 0, stopped = gentle(), inView = false;
+let elapsed = 0, last = 0, tick = 0, trailer = null;
+let hover = null, preview = null, previewTarget = null, pending = 0;
+let lastFocus = null, playing = '', row = null;
+
+function enterPage() {
+  $('header').classList.toggle('shade', scrollY > 26);
+}
+window.addEventListener('scroll', enterPage, {passive:true});
+enterPage();
+function loadImage(img) {
+  if (!img.dataset.src) return;
+  img.src = img.dataset.src;
+  img.removeAttribute('data-src');
+}
+if ('IntersectionObserver' in window) {
+  const images = new IntersectionObserver(items => {
+    for (const item of items) if (item.isIntersecting) {
+      loadImage(item.target);
+      images.unobserve(item.target);
+    }
+  });
+  all('img[data-src]').forEach(img => images.observe(img));
+  const rise = new IntersectionObserver(items => {
+    for (const item of items) if (item.isIntersecting) {
+      if (!gentle() && item.boundingClientRect.top > innerHeight * .65) item.target.classList.add('enter');
+      rise.unobserve(item.target);
+    }
+  });
+  all('.shelf,#channels,#cinema').forEach(e => rise.observe(e));
+} else {
+  all('img[data-src]').forEach(loadImage);
+}
+function expireBadges() {
+  all('[data-until]').forEach(badge => {
+    const left = Number(badge.dataset.until) * 1000 - Date.now();
+    if (left <= 0) badge.remove();
+    else setTimeout(() => badge.remove(), Math.min(left, 86400000));
+  });
+}
+expireBadges();
+
+function video(host, src, loop) {
+  const v = document.createElement('video');
+  v.muted = true;
+  v.defaultMuted = true;
+  v.playsInline = true;
+  v.loop = loop;
+  v.setAttribute('playsinline','');
+  v.setAttribute('muted','');
+  v.setAttribute('aria-hidden','true');
+  v.addEventListener('playing', () => v.classList.add('ready'), {once:true});
+  v.src = src;
+  host.append(v);
+  return v;
+}
+function release(v) {
+  if (!v) return;
+  v.pause();
+  v.removeAttribute('src');
+  v.load();
+  v.remove();
+}
+function artwork() {
+  const slide = slides[active];
+  const cover = $('[data-cover]', slide), art = $('[data-wide]', slide);
+  if (cover && !cover.hasAttribute('src')) cover.src = cover.dataset.cover;
+  if (wide.matches && art && !art.hasAttribute('src')) art.src = art.dataset.wide;
+}
+function progress(now) {
+  elapsed += Math.min(250, now - last);
+  last = now;
+  if (elapsed >= 8000) {
+    show(active + 1);
+    return;
+  }
+  $('i',bars[active]).style.transform = 'scaleX(' + (elapsed / 8000) + ')';
+  tick = requestAnimationFrame(progress);
+}
+function runHero() {
+  cancelAnimationFrame(tick);
+  pause.classList.toggle('paused', stopped);
+  pause.setAttribute('aria-label', stopped ? '미리보기 재생' : '미리보기 일시 정지');
+  if (!inView || unavailable() || stopped || (slides[active].contains(document.activeElement) && document.activeElement.matches(':focus-visible'))) {
+    if (trailer) trailer.pause();
+    return;
+  }
+  const slide = slides[active];
+  if (!trailer && slide.dataset.clip) trailer = video($('.portrait',slide), slide.dataset.clip, false);
+  if (trailer) trailer.play().catch(() => {});
+  last = performance.now();
+  tick = requestAnimationFrame(progress);
+}
+function show(index) {
+  release(trailer);
+  trailer = null;
+  const moveFocus = slides[active].contains(document.activeElement);
+  active = (index + slides.length) % slides.length;
+  elapsed = 0;
+  slides.forEach((slide, i) => {
+    slide.hidden = i !== active;
+    bars[i].setAttribute('aria-pressed', String(i === active));
+    $('i',bars[i]).style.transform = '';
+  });
+  $('.stepnum b').textContent = String(active + 1).padStart(2,'0');
+  artwork();
+  if (moveFocus) bars[active].focus({preventScroll:true});
+  runHero();
+}
+bars.forEach((b, i) => b.onclick = () => show(i));
+pause.onclick = () => { stopped = !stopped; runHero(); };
+hero.addEventListener('focusin', runHero);
+hero.addEventListener('focusout', () => requestAnimationFrame(runHero));
+hero.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+    e.preventDefault();
+    show(active + (e.key === 'ArrowRight' ? 1 : -1));
+  }
+});
+let start = null;
+hero.addEventListener('touchstart', e => {
+  start = e.touches.length === 1 ? e.touches[0] : null;
+}, {passive:true});
+hero.addEventListener('touchend', e => {
+  if (!start || !e.changedTouches.length) return;
+  const dx = e.changedTouches[0].clientX - start.clientX;
+  const dy = e.changedTouches[0].clientY - start.clientY;
+  start = null;
+  if (Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy)*1.45) show(active + (dx < 0 ? 1 : -1));
+}, {passive:true});
+
+function choose(panel, reveal=false) {
+  if (!panel) return;
+  selected = panel;
+  panels.forEach(p => {
+    const open = !wide.matches || p === selected;
+    p.classList.toggle('active', p === selected);
+    $('.select',p).setAttribute('aria-expanded', String(open));
+    $('.more',p).hidden = !open;
+  });
+  if (!reveal) return;
+  const strip = $('.panels');
+  if (!wide.matches) strip.scrollTo({left:panel.offsetLeft-panels[0].offsetLeft,behavior:behavior()});
+  $('#channels').scrollIntoView({block:'start',behavior:behavior()});
+}
+$('.panels').classList.add('enhanced');
+panels.forEach(panel => {
+  panel.addEventListener('pointerenter', e => {
+    if (wide.matches && e.pointerType === 'mouse' && !$('.more',selected).contains(document.activeElement)) choose(panel);
+  });
+  $('.select',panel).onclick = () => choose(panel);
+  panel.addEventListener('focusin', () => choose(panel));
+});
+choose(selected);
+all('.browse').forEach(a => a.addEventListener('click', e => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  const panel = $(a.hash);
+  choose(panel, true);
+  if (panel) $('.select',panel).focus({preventScroll:true});
+}));
+
+function scrollCard(track, dir) {
+  const items = Array.from(track.children);
+  const left = track.getBoundingClientRect().left + parseFloat(getComputedStyle(track).paddingLeft);
+  const offset = item => item.getBoundingClientRect().left - left;
+  const next = (dir < 0 ? items.reverse() : items).find(item => dir * offset(item) > 3);
+  if (next) track.scrollBy({left:offset(next),behavior:behavior()});
+}
+function arrows(track) {
+  const box = $('.arrows',track.parentNode);
+  const end = track.scrollWidth - track.clientWidth;
+  box.hidden = end < 3 || !wide.matches;
+  box.firstElementChild.disabled = track.scrollLeft < 2;
+  box.lastElementChild.disabled = track.scrollLeft >= end-2;
+}
+strips.forEach(track => {
+  const box = $('.arrows',track.parentNode);
+  box.firstElementChild.onclick = () => scrollCard(track,-1);
+  box.lastElementChild.onclick = () => scrollCard(track,1);
+  track.addEventListener('scroll', () => arrows(track), {passive:true});
+  arrows(track);
+});
+[...strips, $('.panels')].forEach(track => track.addEventListener('keydown', e => {
+  if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+  e.preventDefault();
+  const dir = e.key === 'ArrowRight' ? 1 : -1;
+  const at = e.target.closest('.tile,.panel');
+  if (!at && track.classList.contains('panels') && wide.matches) {
+    $('.select',selected).focus({preventScroll:true});
+    return;
+  }
+  if (!at) return scrollCard(track,dir);
+  const sibling = dir < 0 ? at.previousElementSibling : at.nextElementSibling;
+  if (!sibling) return;
+  ($('.select',sibling) || sibling).focus({preventScroll:true});
+  sibling.scrollIntoView({block:'nearest',inline:'nearest',behavior:behavior()});
+}));
+
+// 모든 줄이 한 재생 자리를 공유한다. 폰은 눈에 들어온 줄의 가운데 한 편만 고른다.
+const tiles = all('.tile,.feature,.episode');
+const visible = new Set();
+function center() {
+  let nearest = null, score = Infinity;
+  for (const tile of visible) {
+    const rect = $('.still',tile).getBoundingClientRect();
+    const x = rect.left + rect.width/2, y = rect.top + rect.height/2;
+    if (x < 0 || x > innerWidth || y < 0 || y > innerHeight) continue;
+    const d = Math.abs(y-innerHeight/2) + Math.abs(x-innerWidth/2)*.7;
+    if (d < score) { nearest = tile; score = d; }
+  }
+  return nearest;
+}
+function pickPreview() {
+  const tile = unavailable() || gentle() || inView ? null : (mouse.matches ? hover : center());
+  if (previewTarget === tile) return;
+  clearTimeout(pending);
+  release(preview);
+  preview = null;
+  previewTarget = tile;
+  if (!tile) return;
+  const src = info(tile.dataset.id).dataset.video;
+  if (src) pending = setTimeout(() => {
+    preview = video($('.still',tile),src,true);
+    preview.play().catch(() => {});
+  }, mouse.matches ? 150 : 320);
+}
+function visibility() {
+  const was = inView;
+  inView = hero.getBoundingClientRect().bottom > innerHeight * .38;
+  if (was !== inView) runHero();
+  pickPreview();
+}
+tiles.forEach(tile => {
+  const over = () => { hover = tile; pickPreview(); };
+  const out = () => { if (hover === tile) hover = null; pickPreview(); };
+  tile.addEventListener('mouseenter',over);
+  tile.addEventListener('mouseleave',out);
+  tile.addEventListener('focus',over);
+  tile.addEventListener('blur',out);
+});
+if ('IntersectionObserver' in window) {
+  const watch = new IntersectionObserver(entries => {
+    entries.forEach(e => e.isIntersecting ? visible.add(e.target) : visible.delete(e.target));
+    pickPreview();
+  }, {threshold:[0,.5,1]});
+  tiles.forEach(t => watch.observe(t));
+}
+let scheduled = false;
+function schedule() {
+  if (scheduled) return;
+  scheduled = true;
+  requestAnimationFrame(() => { scheduled=false; visibility(); });
+}
+window.addEventListener('scroll',schedule,{passive:true});
+strips.forEach(t => t.addEventListener('scroll',schedule,{passive:true}));
+window.addEventListener('resize', () => {
+  artwork(); choose(selected); strips.forEach(arrows); schedule();
+});
+document.fonts.ready.then(() => strips.forEach(arrows));
+document.addEventListener('visibilitychange', () => { runHero(); pickPreview(); });
+function preference() {
+  stopped = gentle();
+  runHero(); pickPreview();
+}
+if (reduce.addEventListener) reduce.addEventListener('change',preference);
+if (navigator.connection && navigator.connection.addEventListener) navigator.connection.addEventListener('change',preference);
+
+function inRow(id, section) {
+  return section && all('a[data-id]',section).find(a => a.dataset.id === id);
+}
+function display(id) {
+  const entry = info(id);
+  const byHash = document.getElementById(history.state && history.state.rowId);
+  row = inRow(id,byHash) ? byHash : library.find(s => s.id !== 'new' && s.id !== 'top' && inRow(id,s));
+  const source = inRow(id,row) || all('a[data-id]').find(a => a.dataset.id === id);
+  const group = $('small',entry).textContent;
+  const title = $('h3',entry).textContent;
+  const song = group.endsWith(' · 노래');
+  player.className = entry.dataset.channel + (song ? ' song' : '');
+  $('#watch-category').textContent = group;
+  $('#watch-title').textContent = title;
+  $('#watch-line').textContent = $('p',entry).textContent;
+  $('#yt').href = source.href;
+  const ig = entry.dataset.ig;
+  $('#ig').hidden = !ig;
+  $('#ig').href = ig ? 'https://www.instagram.com/reel/' + encodeURIComponent(ig) + '/' : '';
+  const ids = row ? all('[data-id]',row).map(a=>a.dataset.id) : [id];
+  const i = ids.indexOf(id);
+  $('.siblings').hidden = ids.length < 2;
+  function adjacent(btn, target) {
+    btn.disabled = !target;
+    btn.onclick = () => {
+      if (!target) return;
+      history.replaceState(history.state,'','#v='+target);
+      display(target);
+    };
+  }
+  adjacent($('#prev'),ids[i-1]);
+  adjacent($('#next'),ids[i+1]);
+  if (!player.open) {
+    lastFocus = document.activeElement;
+    player.showModal();
+    document.documentElement.classList.add('watching');
+    runHero(); pickPreview();
+  }
+  playing = id;
+  const frame = document.createElement('iframe');
+  frame.title = title;
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.allowFullscreen = true;
+  frame.referrerPolicy = 'strict-origin-when-cross-origin';
+  frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0';
+  screen.replaceChildren(frame);
+  player.scrollTop = 0;
+  close.focus({preventScroll:true});
+}
+function hide() {
+  if (!player.open) return;
+  screen.replaceChildren();
+  player.close();
+  playing = '';
+  document.documentElement.classList.remove('watching');
+  if (lastFocus) lastFocus.focus({preventScroll:true});
+  runHero(); pickPreview();
+}
+function route() {
+  const match = /^#v=([a-zA-Z0-9_-]{11})$/.exec(location.hash);
+  if (match && info(match[1]) && typeof player.showModal === 'function') {
+    if (playing !== match[1]) display(match[1]);
+  } else {
+    hide();
+    const panel = panels.find(p => '#' + p.id === location.hash);
+    if (panel) choose(panel,true);
+  }
+}
+function dismiss() {
+  if (history.state && history.state.fromHub) history.back();
+  else {
+    history.replaceState(null,'',location.pathname+location.search);
+    hide();
+  }
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-id]');
+  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey ||
+      typeof player.showModal !== 'function') return;
+  e.preventDefault();
+  const parent = a.closest('[data-row]');
+  history.pushState({fromHub:true,rowId:parent ? parent.id : ''},'','#v='+a.dataset.id);
+  display(a.dataset.id);
+  lastFocus = a;
+});
+close.onclick = dismiss;
+player.addEventListener('cancel', e => { e.preventDefault(); dismiss(); });
+player.addEventListener('click', e => {
+  if (e.target !== player) return;
+  const r = player.getBoundingClientRect();
+  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dismiss();
+});
+player.addEventListener('keydown', e => {
+  if (e.key !== 'Tab') return;
+  const focusable = all('button:enabled,iframe,a[href]',player).filter(e=>e.getClientRects().length);
+  const end = focusable[focusable.length-1];
+  if (e.shiftKey && document.activeElement === close) { e.preventDefault(); end.focus(); }
+  else if (!e.shiftKey && document.activeElement === end) { e.preventDefault(); close.focus(); }
+});
+window.addEventListener('popstate',route);
+window.addEventListener('hashchange',route);
+window.addEventListener('pageshow', () => { route(); visibility(); });
+route();
+visibility();
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오빗웍스 ORBITWORKS</title>
+<meta name="description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네. 다섯 갈래 쇼츠를 한곳에서.">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://leecw0105-sudo.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leecw0105-sudo.github.io/">
+<meta property="og:title" content="오빗웍스 ORBITWORKS">
+<meta property="og:description" content="숫자로 읽는 에너지, 콘센트 이야기, 도트백과, 빈 의자, 돌아버리겠네. 다섯 갈래 쇼츠를 한곳에서.">
+<meta property="og:image" content="https://leecw0105-sudo.github.io/img/og.jpg?e3f4d648">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050505'/%3E%3Ccircle cx='11' cy='16' r='3.5' fill='%23c8ff2e'/%3E%3Ccircle cx='21' cy='16' r='3.5' fill='%23c8ff2e'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:hub;src:url(font/hub.woff?bf35a39e) format('woff');font-display:swap}
+@font-face{font-family:goods;src:url(font/goods.woff?0c3811c2) format('woff');font-display:swap}
+@font-face{font-family:node;src:url(font/node.woff?3581c641) format('woff');font-display:swap}
+@font-face{font-family:dots;src:url(font/dots.woff?637c7576) format('woff');font-display:swap}
+@font-face{font-family:orbit;src:url(font/orbit.woff?6c0b6c9f) format('woff');font-display:swap;font-weight:200 900}
+@font-face{font-family:hong;src:url(font/hong.woff?171a016d) format('woff');font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#050505;color:#fff;font-family:"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+header{position:relative;z-index:2;padding:34px 24px 0}
+h1{font:400 74px/1 hub,serif;letter-spacing:-.02em;-webkit-text-stroke:2px}
+h1 i{display:block;font-style:normal;font-size:27px;letter-spacing:.115em;margin:12px 0 0 3px;color:#c8ff2e;-webkit-text-stroke:1.2px}
+header p{margin:18px 0 0 3px;font-size:16px;color:#d8d5cf}
+
+/* 장면: 그림이 화면 끝까지 차고, 컷처럼 바로 이어진다 */
+.scene{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;background:var(--bg);color:var(--ink)}
+.scene picture,.scene img{display:block;width:100%;height:auto}
+.scene picture{position:relative;z-index:-1;overflow:hidden}
+.scene picture:after{content:"";position:absolute;inset:-1px 0;background:var(--veil)}
+.go{display:block;padding:0 24px}
+.go:after{content:"";position:absolute;inset:0;z-index:1}
+h2{font-weight:400;font-size:20px;line-height:1.2}
+.go p{font-size:52px;line-height:1.1;margin-top:10px}
+.go span{display:block}.go i{font-style:normal}
+.reel{position:relative;z-index:2;align-self:flex-start;display:flex;gap:13px;align-items:flex-start;min-height:52px;margin:14px 0 0;padding:14px 24px 14px;font-size:20px;line-height:1.35}
+.reel svg{flex:none;width:13px;height:15px;margin-top:.32em;fill:var(--hot)}
+.reel small{display:block;font-size:15px;opacity:.82;margin-top:3px}
+.more{position:relative;z-index:2;margin:0 24px;font-size:17px}
+.more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:11px;min-height:48px;padding-right:18px}
+.more summary::-webkit-details-marker{display:none}
+.more summary:before{content:"";width:9px;height:9px;margin:0 2px;border:solid var(--hot);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}
+.more[open] summary:before{transform:translateY(2px) rotate(225deg)}
+.more div{padding-bottom:12px}
+.more h3{font-weight:400;font-size:17px;color:var(--hot);margin:16px 0 6px}
+.more a{display:block;padding:12px 0;font-size:18px;line-height:1.4;border-top:1px solid;border-color:color-mix(in srgb,var(--ink) 24%,transparent)}
+a:focus-visible{outline:3px solid var(--hot,#c8ff2e);outline-offset:-3px}
+.go:focus-visible{outline:0}.go:focus-visible:after{outline:3px solid var(--hot);outline-offset:-4px}
+
+.node{--bg:#050505;--ink:#fff;--hot:#c8ff2e;--veil:linear-gradient(#050505,#05050500 22%,#05050500 62%,#050505);font-family:node,sans-serif;margin-top:-84px;padding-bottom:26px}
+.node .go{margin-top:-128px}
+.node .go p{font-size:60px;line-height:1.04;letter-spacing:-.03em}
+.node .go span+span{color:#c8ff2e}
+
+.dots{--bg:#152a46;--ink:#fff;--hot:#ffd23f;--veil:linear-gradient(var(--bg),#152a4600 14%,#152a4600 88%,var(--bg));font-family:dots,monospace;padding:40px 0 24px}
+.dots .go{order:-1}
+.dots h2{color:#ffd23f}
+.dots .go p{font-size:44px;letter-spacing:-.02em;margin-top:14px;white-space:nowrap}
+.dots picture{margin-top:4px}
+.dots .reel{margin-top:4px}
+
+.orbit{--bg:#050a0c;--ink:#f6ecdd;--hot:#e88b4a;--veil:linear-gradient(90deg,#050a0ce0,#050a0cb0 34%,#050a0c00 56%),linear-gradient(#050a0c00 78%,var(--bg));font-family:orbit,serif;font-weight:330;padding-bottom:26px}
+.orbit .go{position:absolute;top:34px;left:22px;padding:0;writing-mode:vertical-rl;text-orientation:upright;display:flex;flex-direction:column}
+.orbit .go:after{inset:-34px -400px -400px -22px}
+.orbit h2{font-weight:500;font-size:17px;letter-spacing:.12em;order:2;color:#e9a06c}
+.orbit .go p{font-size:36px;line-height:1.32;letter-spacing:.04em;margin:0}
+.orbit .go p{word-spacing:-.62em}.orbit .go p i{display:none}
+.orbit .go span+span{margin-top:1.1em}
+.orbit .reel{margin-top:-62px;font-size:21px;font-weight:500}
+
+.snow{--bg:#c3cddb;--ink:#14202f;--hot:#d9480f;--veil:linear-gradient(#c3cddb00 74%,var(--bg) 99%);font-family:snow,cursive;padding-bottom:30px}
+.snow .go{margin-top:-74px;text-align:right;padding-right:28px}
+.snow .go p{font-size:92px;line-height:.86;margin:0;transform:rotate(-3deg);transform-origin:right}
+.snow h2{font-size:34px}
+
+.hong{--bg:#0b0602;--ink:#ffe9ae;--hot:#ffe27a;--veil:linear-gradient(#0b0602d9,#0b060280 22%,#0b060200 40%,#0b060200 80%,var(--bg));font-family:hong,serif;padding-bottom:40px}
+.hong .go{position:absolute;top:44px;left:0;right:0;text-align:center}
+.hong .go:after{inset:-44px 0 -700px}
+.hong .go p{font-size:43px;letter-spacing:.03em;white-space:nowrap}
+.hong .reel{align-self:center;margin-top:-34px;font-size:25px}
+.hong .reel svg{margin-top:.42em}
+.hong .more{text-align:center}.hong .more div{text-align:left}
+
+/* 살림템: 첫 장면의 멀티탭 선이 여기까지 이어진다 */
+.goods{display:block;background:#ece5d6;color:#26211a;padding:0 24px 40px;--hot:#26211a}
+.goods svg{display:block;width:calc(100% + 24px);margin:0 0 22px -24px;height:auto}
+.goods b{font:400 46px/1.1 goods,sans-serif;display:flex;justify-content:space-between;align-items:center}
+.goods b:after{content:"";width:17px;height:17px;border:solid;border-width:5px 5px 0 0;transform:rotate(45deg);margin-right:8px}
+.goods small{display:block;margin-top:12px;font-size:14px;line-height:1.5;color:#554c3f}
+footer{padding:22px 24px 34px;font-size:14px;color:#a8a49c}
+
+@media (max-width:359px){.dots .go p,.hong .go p{font-size:36px}.node .go p{font-size:52px}h1{font-size:62px}}
+@media (min-width:760px){
+header{padding:52px 7vw 0;display:flex;align-items:flex-end;gap:36px}
+h1{font-size:104px}h1 i{font-size:38px}header p{font-size:19px;margin-bottom:6px}
+.scene{display:block;height:clamp(500px,47vw,820px);padding:0;margin:0}
+.scene picture{position:absolute;inset:0}
+.scene img{height:100%;object-fit:cover}
+.scene .go,.scene .reel{position:absolute;left:7vw;right:auto;margin:0;padding:0;text-align:left}
+.scene .go:after{inset:-1000px -2000px}
+.scene .go{bottom:50%}
+.scene .reel{top:calc(50% + 14px);padding:12px 0;max-width:min(26vw,420px);font-size:21px}
+h2{font-size:24px}
+.scene .more{position:absolute;right:4vw;top:22px;margin:0;width:min(33vw,430px);text-align:right}
+.scene .more[open]{bottom:22px;overflow:auto;text-align:left;padding:0 22px;background:var(--bg)}
+.node{--veil:linear-gradient(#050505,#05050500 22%,#05050500 80%,#050505)}
+.node .go{bottom:55%}.node .reel{top:56%}.node .go p{font-size:clamp(40px,5vw,84px)}
+.dots{--veil:none}.dots .go{bottom:63%}.dots .go p{font-size:clamp(38px,4vw,66px)}.dots .reel{top:61%}
+.dots picture{margin:0}
+.orbit{--veil:linear-gradient(90deg,#050a0cf0,#050a0cc0 32%,#050a0c00 52%)}
+.orbit .go{top:auto;writing-mode:horizontal-tb;display:block}
+.orbit h2{font-size:22px}.orbit .go p{font-size:clamp(38px,4vw,66px);margin-top:14px;word-spacing:0}.orbit .go p i{display:inline}.orbit .go span+span{margin:0}
+.snow{--veil:none}.snow .go{bottom:42%}.snow .go p{font-size:min(7.2vw,140px);margin:0}.snow h2{font-size:40px}
+.hong{--veil:linear-gradient(90deg,#0b0602f0,#0b0602a0 34%,#0b060200 56%)}
+.hong .go{top:auto}.hong .go p{font-size:clamp(42px,4.4vw,72px)}.hong .reel{font-size:26px}
+.goods{padding:0 7vw 56px;display:grid;grid-template-columns:1fr 1fr;column-gap:5vw;align-items:center}
+.goods svg{grid-row:1/3;width:calc(100% + 7vw);margin:0 0 0 -7vw}
+.goods b{font-size:clamp(38px,5vw,64px);align-self:end}.goods small{align-self:start}
+footer{padding:26px 7vw 40px}
+}
+@media (min-width:760px) and (max-width:1100px){.snow .go p{font-size:6vw}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+.scene img{transform-origin:50% 40%;animation:push linear both;animation-timeline:view()}
+@keyframes push{from{transform:scale(1.07)}60%,to{transform:none}}}}
+</style>
+</head>
+<body>
+<header><h1>오빗웍스<i>ORBITWORKS</i></h1><p>어느 장면으로 들어갈까요?</p></header>
+<main>
+<section class="scene node">
+<picture><source media="(min-width:760px)" srcset="img/node-wide.webp?334d6620" width="1600" height="765"><img src="img/node-tall.webp?06faff66" width="860" height="977" alt="멀티탭 하나에 로켓, 전기차, 서버, 채굴기, 돔 건물이 모두 꽂혀 있다"></picture>
+<a class="go" href="https://www.youtube.com/@dangajangbu"><h2>노드 | NODE</h2><p><span>결국<i>,</i></span> <span>콘센트 하나.</span></p></a>
+<a class="reel" href="https://www.youtube.com/shorts/ChTH91asjG0"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>세상에서 제일 싼 택시</span></a>
+<details class="more"><summary>인스타 릴스 6편</summary><div><h3>숫자로 읽는 에너지</h3><a href="https://www.instagram.com/reel/DhZC8xdIl_R/">미국 최대 전력망에 생긴 16,313MW 빈틈</a><a href="https://www.instagram.com/reel/DhZC5zuPLOF/">23도를 20도로 낮추면 한 달 2만 원?</a><a href="https://www.instagram.com/reel/DhZCtpWNeze/">아마존이 원전을 20년 치 계약했다</a><h3>콘센트 이야기</h3><a href="https://www.instagram.com/reel/DhYsBRPMf8i/">세상에서 제일 싼 택시</a><a href="https://www.instagram.com/reel/DhZDHwwzwfm/">한 칸에 한 벌</a><a href="https://www.instagram.com/reel/DhZDCLHsk7O/">남는 햇빛, 아까워서</a></div></details>
+</section>
+<section class="scene dots">
+<picture><source media="(min-width:760px)" srcset="img/dots-wide.webp?7fef2b99" width="1600" height="822"><img src="img/dots-tall.webp?91452e55" width="860" height="589" alt="한 칸을 남기고 돌아선 탐험가, 벽 너머에는 등에 마을을 얹고 자는 돌거인" loading="lazy"></picture>
+<a class="go" href="https://www.youtube.com/@dotlabkr"><h2>도트백과</h2><p><span>한 칸 남았는데.</span></p></a>
+<a class="reel" href="https://www.youtube.com/shorts/KXxFttrB_Rk"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>1,500만 년 넘게 못 연 남극 얼음 밑 호수</span></a>
+<details class="more"><summary>인스타 릴스 5편</summary><div><h3>도트백과</h3><a href="https://www.instagram.com/reel/DhZEuKRNNeg/">초강력 풀 만들다 망한 날</a><a href="https://www.instagram.com/reel/DhZEAgjKM6w/">1,500만 년 넘게 못 연 남극 얼음 밑 호수</a><a href="https://www.instagram.com/reel/DhZDcR3zDnB/">집 열쇠만 한 신종, 88년 만에 나왔다</a><a href="https://www.instagram.com/reel/DhZDWdwgmN2/">3,200년 숨바꼭질, 왕자의 관</a><a href="https://www.instagram.com/reel/DhZDNyGBuoZ/">주머니 속 초콜릿이 녹아버린 날</a></div></details>
+</section>
+<section class="scene orbit">
+<picture><source media="(min-width:760px)" srcset="img/orbit-wide.webp?9c028004" width="1600" height="765"><img src="img/orbit-tall.webp?9a9e93eb" width="860" height="968" alt="막차에서 서로 기대어 자는 원시인, 회사원, 우주인" loading="lazy"></picture>
+<a class="go" href="https://www.youtube.com/@cworbitworks"><h2>오빗웍스</h2><p><span>7만 년째<i>,</i></span> <span>집에 가는 중</span></p></a>
+<a class="reel" href="https://www.youtube.com/shorts/HBDi7U_CqlY"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다<small>돌아버리겠네 1화</small></span></a>
+<details class="more"><summary>인스타 릴스 1편</summary><div><h3>돌아버리겠네</h3><a href="https://www.instagram.com/reel/DhZD62ZJuCD/">멕시코에서 딸 전화 한 통 받으려면 40명이 필요하다</a></div></details>
+</section>
+<section class="scene hong">
+<picture><source media="(min-width:760px)" srcset="img/hong-wide.webp?6ac93de2" width="1600" height="765"><img src="img/hong-tall.webp?db271c14" width="860" height="1209" alt="노란 안개 속 빈 의자와 그 뒤에 선 흐릿한 그림자" loading="lazy"></picture>
+<a class="go" href="https://www.youtube.com/@hongtarot2"><h2>홍타로</h2><p><span>부재중 전화 1통</span></p></a>
+<a class="reel" href="https://www.youtube.com/shorts/Jq3Cn8bv9W8"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 12 7 0 14z"/></svg><span>10초 뒤<small>〈빈 의자〉</small></span></a>
+<details class="more"><summary>인스타 릴스 3편</summary><div><h3>빈 의자</h3><a href="https://www.instagram.com/reel/DhZD1z2tOZ_/">3편, 10초 뒤</a><a href="https://www.instagram.com/reel/DhZDrraT9PI/">2편, 여기, 아까 지나왔는데</a><a href="https://www.instagram.com/reel/DhZDkTWhOd6/">1편, 따라오는 것</a></div></details>
+</section>
+<a class="goods" href="https://leecw0105-sudo.github.io/danga-notes/links/">
+<svg viewBox="0 0 366 130" fill="none" stroke="#26211a" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M-5 44C70 20 96 104 150 86"/><rect x="150" y="62" width="186" height="42" rx="9" fill="#fff"/><g fill="#26211a" stroke="none"><circle cx="206" cy="83" r="3.4"/><circle cx="217" cy="83" r="3.4"/><circle cx="246" cy="83" r="3.4"/><circle cx="257" cy="83" r="3.4"/><circle cx="286" cy="83" r="3.4"/><circle cx="297" cy="83" r="3.4"/></g><rect x="166" y="74" width="20" height="18" rx="4" fill="#9fdc00" stroke-width="3.5"/></svg>
+<b>살림템 모음</b><small>제휴 링크가 있는 페이지예요. 구매하시면 일정액의 수수료를 받습니다.</small></a>
+</main>
+<footer>@node.energy</footer>
+</body>
+</html>
